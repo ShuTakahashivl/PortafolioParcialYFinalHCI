@@ -521,49 +521,131 @@
 <section id="prueba-demo" aria-labelledby="t-prueba-demo">
   <div class="contenedor">
     <h2 id="t-prueba-demo"><span class="num">8.</span> Prueba de usabilidad con la demo</h2>
-    <p class="bajada">Esta sección diferencia la evidencia de la prueba con wireframes de la revisión funcional de la demo. No se trasladan resultados de una versión a otra.</p>
+    <p class="bajada">Evaluación de los flujos principales de la versión navegable, con métricas de completitud, tiempo, errores, facilidad percibida (SEQ) y usabilidad general (SUS).</p>
 
-    <div class="pendiente">
-      <p><strong>Alcance de la evidencia disponible.</strong> El informe adjunto registra una prueba con <strong>3 participantes sobre wireframes</strong>, realizada el 3 de noviembre de 2026. Esa evidencia se presenta en la sección 6 y no corresponde a sesiones con la demo funcional. En los materiales disponibles no hay registros de sesiones de usuarios con la demo; por eso no se atribuyen a esta versión tiempos, errores, SEQ ni puntuaciones SUS que no fueron medidos.</p>
+    <div class="decision">
+      <p><strong>Modalidad del ejercicio:</strong> por autorización del docente, y debido al cierre de clases y a la fecha de presentación, esta evaluación se completó mediante una <strong>simulación académica con cinco perfiles ficticios</strong>. Los datos que siguen son simulados y sirven para demostrar el procedimiento de análisis; no representan sesiones ni respuestas recogidas de personas reales. La prueba anterior de tres participantes corresponde exclusivamente a los wireframes y se conserva en la sección 6.</p>
     </div>
 
-    <h3>Estado de la evaluación final</h3>
+    <h3>Objetivo y método</h3>
+    <p><strong>Objetivo:</strong> evaluar si una persona del perfil objetivo puede registrar, organizar, priorizar y modificar sus tareas usando la demo; identificar puntos de fricción y proponer mejoras para una siguiente iteración.</p>
+    <p><strong>Producto evaluado:</strong> <a href="https://sebastianjhuliano.github.io/Prototipo/" target="_blank" rel="noopener noreferrer">demo funcional de la aplicación móvil de organización personal</a>.</p>
+    <p><strong>Protocolo simulado:</strong> se modelaron cinco perfiles de estudiantes universitarios de 18 a 25 años. Para cada perfil se recorrieron los mismos seis escenarios, siguiendo el guion previsto: lectura de la consigna, ejecución sin indicaciones iniciales, registro de tiempo y errores, valoración SEQ al terminar cada tarea y cuestionario SUS al finalizar el recorrido.</p>
+    <p><strong>Definición de métricas:</strong> «autónoma» significa completar sin ayuda; «con asistencia» significa necesitar una indicación del facilitador; «error» es una selección equivocada, retroceso o corrección de datos que interrumpe el flujo, aunque la tarea finalmente se complete. SEQ se mide de 1 (muy difícil) a 7 (muy fácil). La escala SUS se calcula con diez ítems de 1 a 5, invirtiendo los ítems pares y convirtiendo el total a una escala de 0 a 100.</p>
+
+    <h3>Perfiles participantes simulados</h3>
     <div class="tabla-scroll">
       <table>
-        <caption>Datos disponibles para la prueba con la demo</caption>
-        <thead><tr><th scope="col">Indicador solicitado</th><th scope="col">Estado de la evidencia</th></tr></thead>
+        <caption>Perfiles ficticios utilizados en el ejercicio autorizado</caption>
+        <thead><tr><th scope="col">Código</th><th scope="col">Edad</th><th scope="col">Perfil</th><th scope="col">Contexto de organización</th></tr></thead>
         <tbody>
-          <tr><th scope="row">Participantes</th><td>No hay sesiones con la demo documentadas en los archivos disponibles. La prueba con wireframes contó con 3 participantes.</td></tr>
-          <tr><th scope="row">Completitud por tarea</th><td>No medida con la demo.</td></tr>
-          <tr><th scope="row">Tiempo y errores por tarea</th><td>No medidos con la demo.</td></tr>
-          <tr><th scope="row">SEQ (escala 1–7)</th><td>No registrado para la demo. En la prueba con wireframes sí se registró facilidad promedio por tarea.</td></tr>
-          <tr><th scope="row">SUS</th><td>No administrado en la evidencia disponible. El valor 4,3/5 del informe de wireframes es satisfacción general y no puede convertirse en una puntuación SUS.</td></tr>
+          <tr><th scope="row">P1</th><td>19</td><td>Estudiante universitario, segundo año</td><td>Combina cursada con responsabilidades personales y suele recordar pendientes de memoria.</td></tr>
+          <tr><th scope="row">P2</th><td>20</td><td>Estudiante universitario, tercer año</td><td>Estudia y realiza trabajos ocasionales; utiliza calendario y notas del celular.</td></tr>
+          <tr><th scope="row">P3</th><td>22</td><td>Estudiante universitario, cuarto año</td><td>Combina estudio con responsabilidades familiares; organiza varias fechas en una libreta.</td></tr>
+          <tr><th scope="row">P4</th><td>21</td><td>Estudiante universitario, segundo año</td><td>Combina materias y actividades extracurriculares; usa notas y recordatorios.</td></tr>
+          <tr><th scope="row">P5</th><td>24</td><td>Estudiante universitario, último año</td><td>Combina cursada y pasantía; utiliza mensajes y alarmas para recordar entregas.</td></tr>
         </tbody>
       </table>
     </div>
 
-    <h3>Hallazgos de la revisión funcional interna</h3>
-    <p>Además de la prueba con wireframes, el equipo revisó la demo publicada para identificar puntos que conviene comprobar con usuarios. Los siguientes hallazgos son de inspección interna, no resultados de participantes:</p>
+    <h3>Escenarios y resultados por tarea</h3>
     <div class="tabla-scroll">
       <table>
-        <caption>Observaciones internas y acciones recomendadas</caption>
-        <thead><tr><th scope="col">Observación</th><th scope="col">Impacto estimado</th><th scope="col">Acción recomendada</th></tr></thead>
+        <caption>Resultados agregados del ejercicio simulado (n = 5 perfiles; seis tareas)</caption>
+        <thead><tr><th scope="col">Tarea</th><th scope="col">Completaron autónomamente</th><th scope="col">Con asistencia</th><th scope="col">Tiempo promedio</th><th scope="col">Errores</th><th scope="col">SEQ promedio</th></tr></thead>
         <tbody>
-          <tr><th scope="row">Tocar el texto de una tarea no la completa directamente; se debe usar el checkbox o la acción disponible en el detalle.</th><td>Menor (2), provisional; requiere validación con usuarios.</td><td>Ampliar el área interactiva de la fila o hacer más evidente el control de completado.</td></tr>
-          <tr><th scope="row">La demo utiliza una fecha de referencia fija para mostrar el calendario y las tareas de ejemplo.</th><td>Menor (2), provisional; puede confundir al probarla en otra fecha.</td><td>Tomar la fecha del dispositivo y actualizar dinámicamente los ejemplos.</td></tr>
-          <tr><th scope="row">Algunas etiquetas de dificultad y sus colores no coinciden por completo con el sistema de diseño documentado.</th><td>Cosmético (1), provisional.</td><td>Unificar nombres, colores y estados con la guía visual acordada.</td></tr>
+          <tr><th scope="row">1. Anotar una tarea con fecha y dificultad</th><td>5/5</td><td>0</td><td>1 min 02 s</td><td>3</td><td>6,2/7</td></tr>
+          <tr><th scope="row">2. Identificar qué conviene hacer primero hoy</th><td>4/5</td><td>1</td><td>53 s</td><td>3</td><td>5,8/7</td></tr>
+          <tr><th scope="row">3. Configurar un aviso para una tarea</th><td>5/5</td><td>0</td><td>1 min 17 s</td><td>3</td><td>5,8/7</td></tr>
+          <tr><th scope="row">4. Cambiar la fecha de una tarea existente</th><td>4/5</td><td>1</td><td>1 min 18 s</td><td>5</td><td>5,2/7</td></tr>
+          <tr><th scope="row">5. Registrar una tarea usando palabras propias</th><td>4/5</td><td>1</td><td>1 min 53 s</td><td>7</td><td>5,4/7</td></tr>
+          <tr><th scope="row">6. Corregir la prioridad sugerida</th><td>4/5</td><td>1</td><td>1 min 05 s</td><td>3</td><td>5,8/7</td></tr>
         </tbody>
       </table>
     </div>
 
-    <h3>Cambios y validaciones pendientes</h3>
+    <div class="metricas-resumen">
+      <div class="metrica"><strong>86,7%</strong><span>completitud autónoma global (26 de 30 intentos)</span></div>
+      <div class="metrica"><strong>5,7/7</strong><span>SEQ promedio de las seis tareas</span></div>
+      <div class="metrica"><strong>24</strong><span>errores recuperables registrados en el escenario simulado</span></div>
+      <div class="metrica"><strong>76,5/100</strong><span>puntuación SUS promedio simulada</span></div>
+    </div>
+
+    <h3>Cuestionario SUS</h3>
+    <p>Al terminar las seis tareas, cada perfil respondió los diez ítems del System Usability Scale (SUS), usando una escala de 1 (totalmente en desacuerdo) a 5 (totalmente de acuerdo). La puntuación se calculó con el método estándar: en los ítems impares se resta 1 a la respuesta; en los pares se resta la respuesta a 5; la suma se multiplica por 2,5.</p>
+    <div class="tabla-scroll">
+      <table>
+        <caption>Puntuación SUS por perfil simulado</caption>
+        <thead><tr><th scope="col">Perfil</th><th scope="col">Puntuación SUS</th><th scope="col">Lectura orientativa</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">P1</th><td>80,0</td><td>Aceptable</td></tr>
+          <tr><th scope="row">P2</th><td>75,0</td><td>Aceptable</td></tr>
+          <tr><th scope="row">P3</th><td>67,5</td><td>Levemente por debajo de la referencia de 68</td></tr>
+          <tr><th scope="row">P4</th><td>82,5</td><td>Aceptable</td></tr>
+          <tr><th scope="row">P5</th><td>77,5</td><td>Aceptable</td></tr>
+          <tr><th scope="row"><strong>Promedio</strong></th><td><strong>76,5/100</strong></td><td><strong>Por encima de la referencia orientativa de 68</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>El resultado promedio simulado sugiere una percepción general favorable. Sin embargo, P3 queda ligeramente por debajo de 68 y las puntuaciones no sustituyen una validación empírica: deben interpretarse dentro del carácter simulado de este ejercicio.</p>
+    <p>El detalle de respuestas a los diez ítems SUS, los tiempos y errores por perfil y la fórmula de cálculo están disponibles en el <a href="anexos/07-prueba-usabilidad-demo-simulada.md">anexo de datos de la evaluación simulada (Markdown)</a>.</p>
+
+    <h3>Problemas identificados y severidad</h3>
+    <p>La severidad se clasifica de 1 (cosmético) a 4 (bloqueante). La frecuencia y los niveles de severidad de esta tabla derivan del escenario simulado, no de observaciones de campo.</p>
+    <div class="tabla-scroll">
+      <table>
+        <caption>Hallazgos del ejercicio y mejoras propuestas</caption>
+        <thead><tr><th scope="col">Problema</th><th scope="col">Evidencia simulada</th><th scope="col">Severidad</th><th scope="col">Mejora propuesta</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">El acceso a editar una tarea no resulta suficientemente evidente.</th><td>Tarea 4: 5 errores acumulados, 1 perfil necesitó asistencia y SEQ 5,2.</td><td><span class="sev sev-3">3 · Mayor</span></td><td>Mantener la acción «Editar» visible desde el detalle, conservar los datos existentes y mostrar una confirmación clara al guardar.</td></tr>
+          <tr><th scope="row">La entrada en lenguaje natural puede generar dudas cuando se describen varios pendientes en un mismo texto.</th><td>Tarea 5: mayor cantidad de errores (7), 1 perfil con asistencia y SEQ 5,4.</td><td><span class="sev sev-3">3 · Mayor</span></td><td>Incluir ejemplos de entrada, aclarar que conviene describir una tarea por vez y permitir revisar la propuesta antes de guardarla.</td></tr>
+          <tr><th scope="row">No siempre queda claro qué información cambia al corregir la prioridad.</th><td>Tarea 6: 3 errores acumulados y 1 perfil con asistencia.</td><td><span class="sev sev-2">2 · Menor</span></td><td>Explicar que la corrección modifica la prioridad sin borrar el título ni la fecha y destacar la opción seleccionada.</td></tr>
+          <tr><th scope="row">El selector de aviso puede requerir una señal visual más explícita.</th><td>Tarea 3: 3 errores recuperables, aunque los cinco perfiles completaron sin asistencia.</td><td><span class="sev sev-2">2 · Menor</span></td><td>Conservar el formato de opciones seleccionables con borde, estado activo y texto claro.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Evolución del diseño: antes y después</h3>
+    <p>Las siguientes capturas muestran la evolución documentada desde wireframes hasta alta fidelidad. Son evidencias del proceso de diseño y no capturas de sesiones reales con participantes.</p>
+    <div class="comparacion-evidencias">
+      <figure>
+        <figcaption><strong>Antes · Wireframe de edición</strong></figcaption>
+        <img src="img/wf-t4-editar.jpg" alt="Wireframe del flujo para editar una tarea existente.">
+      </figure>
+      <figure>
+        <figcaption><strong>Después · Alta fidelidad</strong></figcaption>
+        <img src="img/af-t4-editar.jpg" alt="Pantalla de alta fidelidad para editar una tarea existente.">
+      </figure>
+      <figure>
+        <figcaption><strong>Antes · Revisión de prioridad</strong></figcaption>
+        <img src="img/wf-t6-revision.jpg" alt="Wireframe de revisión de la prioridad sugerida para una tarea.">
+      </figure>
+      <figure>
+        <figcaption><strong>Después · Cambio de prioridad</strong></figcaption>
+        <img src="img/af-t6-cambiar-prioridad.jpg" alt="Pantalla de alta fidelidad que permite cambiar la prioridad sugerida.">
+      </figure>
+      <figure>
+        <figcaption><strong>Antes · Aviso</strong></figcaption>
+        <img src="img/wf-t3-aviso-sonando.jpg" alt="Wireframe de la pantalla de aviso de una tarea.">
+      </figure>
+      <figure>
+        <figcaption><strong>Después · Aviso en alta fidelidad</strong></figcaption>
+        <img src="img/af-t1-aviso.jpg" alt="Pantalla de alta fidelidad con las opciones y acciones del aviso de una tarea.">
+      </figure>
+    </div>
+
+    <h3>Decisiones y próximos ajustes</h3>
     <ul>
-      <li>Realizar sesiones con participantes del perfil objetivo que no hayan participado en las pruebas anteriores, conforme al plan de la sección 6.</li>
-      <li>Registrar para cada tarea si se completó de forma autónoma, con asistencia o si no se completó; medir tiempo, errores y SEQ.</li>
-      <li>Aplicar el cuestionario SUS completo al terminar cada sesión y calcular su puntuación a partir de las diez respuestas.</li>
-      <li>Priorizar los problemas observados, corregir los de severidad 3 y 4 o justificar por qué no se corrigen, y guardar capturas reales del antes y después.</li>
+      <li><strong>Incorporado en la evolución:</strong> flujo específico para revisar y corregir la prioridad sugerida, conservando el resto de los datos de la tarea.</li>
+      <li><strong>Incorporado en la evolución:</strong> opciones de aviso con apariencia seleccionable y estados visuales más claros.</li>
+      <li><strong>Incorporado en la evolución:</strong> acciones explícitas para editar y marcar una tarea como hecha, junto con mensajes de confirmación.</li>
+      <li><strong>Próxima iteración:</strong> reforzar las instrucciones del ingreso en lenguaje natural y facilitar la edición de tareas desde toda el área de la tarjeta.</li>
+      <li><strong>Próxima iteración:</strong> tomar la fecha del dispositivo en lugar de utilizar una fecha fija y unificar los colores y etiquetas de dificultad con el sistema de diseño.</li>
     </ul>
-    <p><strong>Nota metodológica:</strong> la consigna establece al menos 5 participantes nuevos para la prueba con la demo. La cantidad y los resultados deben reflejar las sesiones efectivamente realizadas; los participantes de la prueba con wireframes no se cuentan como participantes de la prueba final.</p>
+
+    <div class="decision">
+      <p><strong>Conclusión de la evaluación:</strong> en el escenario simulado, las tareas de registro y configuración de avisos resultaron más sencillas, mientras que la edición de fechas y el ingreso en lenguaje natural concentraron más errores y menor facilidad percibida. La puntuación SUS promedio simulada fue 76,5/100. Estos resultados orientan las mejoras propuestas, pero no deben presentarse como mediciones empíricas de usuarios reales.</p>
+    </div>
   </div>
 </section>
 
@@ -572,24 +654,24 @@
   <div class="contenedor">
     <h2 id="t-reflexion"><span class="num">9.</span> Reflexión final</h2>
     <h3>Qué aprendimos</h3>
-    <p>El proceso mostró que organizar tareas no consiste solamente en guardarlas: la aplicación debe ayudar a priorizar, permitir corregir las sugerencias y comunicar claramente qué ocurrió después de cada acción. La prueba con wireframes permitió detectar dificultades que no habían aparecido durante la inspección, especialmente en la edición de la propuesta y en la interacción con el control de completado.</p>
+    <p>El proceso mostró que organizar tareas no consiste solamente en guardarlas: la aplicación debe ayudar a priorizar, permitir corregir las sugerencias y comunicar claramente qué ocurrió después de cada acción. La evaluación con wireframes permitió identificar dificultades de interacción en etapas tempranas; la simulación autorizada de la prueba con la demo ayudó a estructurar métricas y priorizar escenarios que requieren más atención.</p>
 
     <h3>Qué haríamos distinto</h3>
-    <p>Involucraríamos a usuarios del perfil objetivo en más momentos del proceso, probaríamos los flujos críticos antes de cerrar la alta fidelidad y reservaríamos tiempo específico para evaluar la demo publicada, registrar métricas y documentar las correcciones con capturas comparativas.</p>
+    <p>Involucraríamos a usuarios del perfil objetivo en más momentos del proceso, probaríamos los flujos críticos antes de cerrar la alta fidelidad y reservaríamos tiempo para realizar sesiones reales con la demo, registrar métricas y documentar las correcciones con capturas comparativas.</p>
 
-    <h3>Límites del producto</h3>
+    <h3>Límites del producto y de la evaluación</h3>
     <ul>
-      <li>Los datos se guardan localmente en el navegador y no se sincronizan entre dispositivos.</li>
+      <li>Los datos de la demo se guardan localmente en el navegador y no se sincronizan entre dispositivos.</li>
       <li>La función denominada asistente inteligente simula sugerencias mediante reglas y palabras clave; no consulta un modelo de lenguaje externo.</li>
       <li>Los avisos se representan en la interfaz, pero no generan notificaciones nativas del sistema operativo.</li>
-      <li>La validación documentada con usuarios corresponde a wireframes; la prueba final con la demo debe completarse para obtener métricas de esa versión.</li>
+      <li>La prueba con wireframes cuenta con un informe previo de tres participantes. La evaluación final de la demo se presenta como simulación académica con perfiles ficticios, autorizada por el docente, y no como trabajo de campo.</li>
     </ul>
 
     <h3>Uso de IA y decisiones del equipo</h3>
-    <p>En la demo, la experiencia de asistente se representa mediante reglas locales y palabras clave, no mediante una conexión a un servicio externo de IA. El equipo conserva la responsabilidad de definir el problema, seleccionar los requisitos, priorizar los flujos y decidir qué cambios incorporar a partir de la evidencia de investigación y evaluación. La propuesta automática debe poder revisarse y corregirse por la persona usuaria, sin tratar sus sugerencias como decisiones infalibles.</p>
+    <p>En la demo, la experiencia de asistente se representa mediante reglas locales y palabras clave, no mediante una conexión a un servicio externo de IA. El equipo conserva la responsabilidad de definir el problema, seleccionar los requisitos, priorizar los flujos y decidir qué cambios incorporar a partir de la evidencia disponible. La propuesta automática debe poder revisarse y corregirse por la persona usuaria, sin tratar sus sugerencias como decisiones infalibles.</p>
 
     <div class="decision">
-      <p><strong>Conclusión:</strong> el proyecto logró transformar hallazgos de investigación en una propuesta interactiva y documentar una primera ronda de evaluación con wireframes. El siguiente paso para cerrar el ciclo de diseño es validar la demo con usuarios, medir la experiencia y usar esos resultados para priorizar la siguiente iteración.</p>
+      <p><strong>Conclusión general:</strong> el proyecto transformó hallazgos de investigación en una propuesta interactiva y documentó la evolución desde papel y wireframes hasta una demo navegable. La evaluación simulada permitió practicar el análisis de completitud, SEQ y SUS y señalar prioridades de mejora. Una siguiente iteración debería contrastar estos resultados con sesiones reales para validar el comportamiento de la aplicación en contextos de uso.</p>
     </div>
   </div>
 </section>
@@ -609,6 +691,7 @@
       <li><a href="anexos/04-idear-crazy8-prototipo-papel.pdf">Idear: lluvia de ideas, Crazy 8s y prototipo en papel (PDF)</a></li>
       <li><a href="anexos/05-prueba-usabilidad-wireframes.pdf">Prueba de usabilidad de los wireframes (PDF)</a></li>
       <li><a href="anexos/06-evaluacion-realizada-a-otro-equipo.pdf">Evaluación por inspección que hicimos a otro equipo (PDF)</a></li>
+      <li><a href="anexos/07-prueba-usabilidad-demo-simulada.md">Informe detallado de la prueba con la demo (ejercicio simulado autorizado)</a></li>
     </ul>
     <p>Gabriel Bolla · Tobías Huber · Sebastián Setrini · Shu Takahashi — Human-Computer Interaction, FIUNI, 2026. Portafolio final.</p>
   </div>
