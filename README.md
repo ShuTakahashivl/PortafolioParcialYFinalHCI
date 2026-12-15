@@ -18,12 +18,17 @@ Portafolio final del proyecto de **Human-Computer Interaction** (FIUNI, 2026): p
 
 ## Contenido del portafolio
 
-1. Investigación y empatía.
-2. Definición del problema, perfil y requisitos.
-3. Ideación y selección de la propuesta.
-4. Evolución de wireframes a alta fidelidad.
-5. Evaluaciones, resultados de pruebas con wireframes y plan de validación de la demo.
-6. Demo funcional, video, conclusiones y próximos pasos.
+1. Portada y problema.
+2. Investigación y empatía.
+3. Definición del problema, perfil y requisitos.
+4. Ideación y selección de la propuesta.
+5. Evolución de wireframes a alta fidelidad.
+6. Evaluaciones realizadas y plan de prueba con la demo.
+7. Demo funcional y video.
+8. Estado de la prueba de usabilidad con la demo, evidencia disponible y limitaciones.
+9. Reflexión final, límites del producto y próximos pasos.
+
+**Nota sobre la evaluación:** el informe disponible documenta una prueba con 3 participantes sobre wireframes. No se presentan esos resultados como si fueran una prueba de la demo. En la documentación actual no hay registros de sesiones con usuarios sobre la demo ni respuestas SUS; esos datos deben incorporarse cuando se realicen las sesiones correspondientes.
 
 ## Organización del repositorio
 
