@@ -25,17 +25,17 @@ Portafolio final del proyecto de **Human-Computer Interaction** (FIUNI, 2026): p
 5. Evolución de wireframes a alta fidelidad.
 6. Evaluaciones realizadas y plan de prueba con la demo.
 7. Demo funcional y video.
-8. Prueba de usabilidad con la demo: ejercicio simulado autorizado con cinco perfiles ficticios, métricas SEQ y SUS, problemas y mejoras.
+8. Evaluación funcional exploratoria de la demo: revisión de flujos, hallazgos técnicos y recomendaciones de mejora.
 9. Reflexión final, límites del producto y próximos pasos.
 
-**Nota sobre la evaluación:** la prueba con wireframes (3 participantes) y la evaluación final de la demo son actividades distintas. Por autorización docente, la evaluación de la demo se documenta como ejercicio simulado con cinco perfiles ficticios; sus métricas no representan sesiones ni respuestas de usuarios reales. El detalle de tareas, tiempos, errores, respuestas SUS y cálculos está en `anexos/07-prueba-usabilidad-demo-simulada.md`.
+**Nota sobre la evaluación:** la prueba de usabilidad con tres participantes corresponde a los wireframes y se conserva como evidencia de esa etapa. Para la demo se documenta una revisión funcional de la implementación, con el alcance y las limitaciones identificadas. No se atribuyen a usuarios resultados que no estén respaldados por registros. El detalle de los flujos y hallazgos está en `anexos/07-revision-funcional-demo.md`.
 
 ## Organización del repositorio
 
 - `index.html`: portafolio web.
 - `css/estilos.css`: estilos y adaptación responsive.
 - `img/`: capturas, fotos y diagramas.
-- `anexos/`: documentos de trabajo y evidencias de las etapas del proceso, incluido el informe de evaluación simulada de la demo.
+- `anexos/`: documentos de trabajo y evidencias de las etapas del proceso, incluido el informe de revisión funcional de la demo.
 
 La demo funcional se aloja en un repositorio público separado del portafolio y se enlaza desde la página y desde este README. El video de demostración también queda enlazado e incrustado en la sección final del portafolio.
 
