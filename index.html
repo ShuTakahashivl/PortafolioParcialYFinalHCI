@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Aplicación Móvil de Organización Personal · Portafolio HCI</title>
-  <meta name="description" content="Portafolio del proceso de diseño centrado en el usuario de una aplicación móvil de organización personal para estudiantes universitarios sobrecargados.">
+  <title>Aplicación Móvil de Organización Personal · Portafolio final HCI</title>
+  <meta name="description" content="Portafolio final del proceso de diseño centrado en el usuario de una aplicación móvil de organización personal: investigación, definición, ideación, prototipado, evaluación y demo funcional.">
   <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
@@ -13,13 +13,15 @@
 <!-- 1. PORTADA -->
 <header class="portada" id="portada">
   <div class="contenedor">
-    <p class="etiqueta">Human-Computer Interaction · FIUNI · Portafolio parcial</p>
+    <p class="etiqueta">Human-Computer Interaction · FIUNI · Portafolio final</p>
     <h1>Aplicación Móvil de Organización Personal</h1>
     <p class="problema">Los estudiantes universitarios con mucha carga confían en su memoria para recordar entregas y compromisos, y cuando llega el cansancio esa memoria falla: se olvidan tareas, pierden puntos y viven con estrés constante.</p>
     <ul class="datos">
       <li><strong>Para quién</strong>Estudiantes universitarios que combinan cursada, entregas y responsabilidades personales</li>
       <li><strong>Integrantes</strong>Gabriel Bolla · Tobías Huber · Sebastián Setrini · Shu Takahashi</li>
-      <li><strong>Prototipo</strong><a href="https://www.figma.com/design/nhPlANoN5DfQwIHJNg5IWS">Ver el prototipo de alta fidelidad en Figma</a></li>
+      <li><strong>Prototipo</strong><a href="https://www.figma.com/design/nhPlANoN5DfQwIHJNg5IWS" target="_blank" rel="noopener noreferrer">Ver el prototipo de alta fidelidad en Figma</a></li>
+      <li><strong>Demo funcional</strong><a href="https://sebastianjhuliano.github.io/Prototipo/" target="_blank" rel="noopener noreferrer">Probar la aplicación interactiva</a></li>
+      <li><strong>Video de demostración</strong><a href="https://youtu.be/faEXpZ55lS8" target="_blank" rel="noopener noreferrer">Ver el recorrido en video</a></li>
     </ul>
     <div class="galeria-portada">
       <img src="img/af-t1-hoy.jpg" alt="Pantalla Hoy de la versión de alta fidelidad: progreso del día, tareas pendientes y completadas, y el botón Añadir tarea.">
@@ -38,6 +40,8 @@
       <li><a href="#ideacion">Ideación</a></li>
       <li><a href="#prototipo">Evolución del prototipo</a></li>
       <li><a href="#evaluaciones">Evaluaciones y plan de prueba</a></li>
+      <li><a href="#demo">Demo y video</a></li>
+      <li><a href="#cierre">Conclusiones</a></li>
     </ol>
   </div>
 </nav>
@@ -391,14 +395,15 @@
       </table>
     </div>
 
-    <div class="pendiente">
-      <p><strong>Revisión crítica de la alta fidelidad (a corregir en la demo).</strong> Al revisar las pantallas generadas con IA contra el sistema encontramos desvíos que vamos a corregir al programar la demo:</p>
+    <div class="decision">
+      <p><strong>Verificación de la demo publicada.</strong> Al contrastar la versión interactiva con los problemas detectados durante la revisión de alta fidelidad, observamos estos resultados:</p>
       <ul>
-        <li>Algunos encabezados quedaron en inglés («New Task», «Task Details», «Edit Task», «Confirm Delete»).</li>
-        <li>Algunas etiquetas de dificultad y estado usan rellenos de color (naranja, amarillo, verde) que no están en la paleta.</li>
-        <li>En Nueva tarea, la dificultad todavía aparece como Alta/Media/Baja.</li>
-        <li>Se mezcla voseo («Revisá») con tuteo («Revisa»).</li>
-        <li>La barra inferior no es igual en todas las pantallas, y Hoy con «Tarea guardada» todavía usa el botón flotante.</li>
+        <li><strong>Resuelto:</strong> los encabezados y las acciones principales de la demo están en español.</li>
+        <li><strong>Resuelto:</strong> la propuesta del asistente puede editarse conservando el título, la fecha y la prioridad; también se puede corregir la prioridad sin empezar de cero.</li>
+        <li><strong>Resuelto:</strong> las opciones de aviso se presentan como controles seleccionables y la pantalla Hoy muestra retroalimentación al guardar o completar una tarea.</li>
+        <li><strong>Parcial:</strong> una tarea se completa desde el checkbox o desde el botón del detalle/aviso; tocar directamente el texto de la fila todavía no activa la acción.</li>
+        <li><strong>Por ajustar:</strong> las etiquetas de dificultad conservan fondos de color. La pantalla Nueva tarea también mantiene las opciones Alta, Media y Baja; conviene confirmar que esa nomenclatura coincide con el sistema de diseño acordado.</li>
+        <li><strong>Limitación detectada:</strong> la demo fija la fecha actual en 26/10/2026, por lo que el calendario y las fechas de ejemplo quedan desactualizados cuando se utiliza en otra fecha.</li>
       </ul>
     </div>
     <p><a href="https://www.figma.com/design/nhPlANoN5DfQwIHJNg5IWS">Abrir todas las pantallas (wireframes y alta fidelidad) en Figma</a>.</p>
@@ -481,14 +486,63 @@
     </ol>
   </div>
 </section>
+
+<!-- 7. DEMO Y VIDEO -->
+<section id="demo" aria-labelledby="t-demo">
+  <div class="contenedor">
+    <h2 id="t-demo"><span class="num">7.</span> Demo funcional y video de demostración</h2>
+    <p class="bajada">La demo permite recorrer los flujos principales de la aplicación y observar cómo las decisiones de diseño se traducen en una experiencia interactiva.</p>
+
+    <div class="acciones-demo">
+      <a class="boton-demo" href="https://sebastianjhuliano.github.io/Prototipo/" target="_blank" rel="noopener noreferrer">Abrir demo funcional ↗</a>
+      <a class="boton-demo secundario" href="https://youtu.be/faEXpZ55lS8" target="_blank" rel="noopener noreferrer">Ver video de demostración ↗</a>
+    </div>
+
+    <div class="video-wrapper">
+      <iframe src="https://www.youtube-nocookie.com/embed/faEXpZ55lS8" title="Video de demostración de la aplicación móvil de organización personal" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+
+    <h3>Flujos principales disponibles</h3>
+    <ul>
+      <li>Crear una tarea manualmente, asignar una fecha límite, indicar su dificultad y configurar un aviso.</li>
+      <li>Describir pendientes con palabras propias y revisar una propuesta automática de tarea, fecha y prioridad.</li>
+      <li>Editar tareas existentes y corregir la prioridad sugerida.</li>
+      <li>Consultar las tareas en las vistas Hoy y Calendario, marcar actividades como completadas y observar el progreso.</li>
+      <li>Recorrer la pantalla de aviso y simular las acciones de completar o posponer.</li>
+    </ul>
+
+    <h3>Alcance técnico del prototipo</h3>
+    <p>La demo se ejecuta en el navegador y conserva las tareas en el almacenamiento local del dispositivo (<code>localStorage</code>). La función presentada como asistente inteligente utiliza reglas locales y palabras clave; no está conectada a un servicio de inteligencia artificial externo. Del mismo modo, los avisos y la opción de posponer se representan dentro de la interfaz, pero no programan notificaciones reales del sistema operativo. Por eso, el entregable debe entenderse como un prototipo interactivo para demostrar y evaluar flujos de uso, no como una aplicación de producción con servidor y sincronización entre dispositivos.</p>
+  </div>
+</section>
+
+<!-- 8. CIERRE -->
+<section id="cierre" aria-labelledby="t-cierre">
+  <div class="contenedor">
+    <h2 id="t-cierre"><span class="num">8.</span> Conclusiones y próximos pasos</h2>
+    <p>El proceso de diseño centrado en las personas permitió pasar de una necesidad cotidiana —recordar y priorizar múltiples responsabilidades— a una propuesta concreta de organización personal. La investigación orientó la definición del problema; la ideación generó alternativas; y las evaluaciones ayudaron a detectar dificultades de comprensión, retroalimentación y edición antes de consolidar la demo.</p>
+    <div class="decision">
+      <p><strong>Aprendizaje principal:</strong> una herramienta de organización no debe limitarse a almacenar tareas. También tiene que ayudar a decidir qué hacer primero, permitir corregir las sugerencias y comunicar con claridad el resultado de cada acción.</p>
+    </div>
+    <h3>Mejoras para una siguiente versión</h3>
+    <ul>
+      <li>Actualizar la fecha de referencia automáticamente desde el dispositivo y revisar las fechas de ejemplo.</li>
+      <li>Ampliar el área táctil de las tareas para que se puedan completar desde toda la fila.</li>
+      <li>Alinear los colores y las etiquetas de dificultad con el sistema de diseño definido.</li>
+      <li>Integrar un servicio real de IA, notificaciones del sistema y almacenamiento sincronizado, si el alcance futuro lo requiere.</li>
+    </ul>
+  </div>
+</section>
   
 </main>
 
 <footer>
   <div class="contenedor">
-    <h2>Anexos y enlaces</h2>
+    <h2>Anexos, demo y enlaces</h2>
     <ul>
-      <li><a href="https://www.figma.com/design/nhPlANoN5DfQwIHJNg5IWS">Prototipo en Figma: wireframes y alta fidelidad</a></li>
+      <li><a href="https://www.figma.com/design/nhPlANoN5DfQwIHJNg5IWS" target="_blank" rel="noopener noreferrer">Prototipo en Figma: wireframes y alta fidelidad</a></li>
+      <li><a href="https://sebastianjhuliano.github.io/Prototipo/" target="_blank" rel="noopener noreferrer">Demo funcional publicada</a></li>
+      <li><a href="https://youtu.be/faEXpZ55lS8" target="_blank" rel="noopener noreferrer">Video de demostración</a></li>
       <li><a href="anexos/01-analisis-de-datos-empatizar.pdf">Análisis de datos de la encuesta y entrevistas (PDF)</a></li>
       <li><a href="anexos/02-presentacion-investigacion-y-definicion.pdf">Presentación «Domando el Caos»: investigación y definición (PDF)</a></li>
       <li><a href="anexos/03-definir-insights-pov-requisitos.pdf">Definir: insights, POV, historias y requisitos (PDF)</a></li>
@@ -496,7 +550,7 @@
       <li><a href="anexos/05-prueba-usabilidad-wireframes.pdf">Prueba de usabilidad de los wireframes (PDF)</a></li>
       <li><a href="anexos/06-evaluacion-realizada-a-otro-equipo.pdf">Evaluación por inspección que hicimos a otro equipo (PDF)</a></li>
     </ul>
-    <p>Gabriel Bolla · Tobías Huber · Sebastián Setrini · Shu Takahashi — Human-Computer Interaction, FIUNI, 2026.</p>
+    <p>Gabriel Bolla · Tobías Huber · Sebastián Setrini · Shu Takahashi — Human-Computer Interaction, FIUNI, 2026. Portafolio final.</p>
   </div>
 </footer>
 </body>
