@@ -41,7 +41,8 @@
       <li><a href="#prototipo">Evolución del prototipo</a></li>
       <li><a href="#evaluaciones">Evaluaciones y plan de prueba</a></li>
       <li><a href="#demo">Demo y video</a></li>
-      <li><a href="#cierre">Conclusiones</a></li>
+      <li><a href="#prueba-demo">Prueba con la demo</a></li>
+      <li><a href="#reflexion">Reflexión final</a></li>
     </ol>
   </div>
 </nav>
@@ -396,7 +397,7 @@
     </div>
 
     <div class="decision">
-      <p><strong>Verificación de la demo publicada.</strong> Al contrastar la versión interactiva con los problemas detectados durante la revisión de alta fidelidad, observamos estos resultados:</p>
+      <p><strong>Revisión funcional interna de la demo (sin participantes).</strong> El equipo contrastó la versión interactiva con los problemas detectados durante la revisión de alta fidelidad. Esta inspección ayuda a preparar la evaluación, pero no equivale a una prueba de usabilidad con usuarios:</p>
       <ul>
         <li><strong>Resuelto:</strong> los encabezados y las acciones principales de la demo están en español.</li>
         <li><strong>Resuelto:</strong> la propuesta del asistente puede editarse conservando el título, la fecha y la prioridad; también se puede corregir la prioridad sin empezar de cero.</li>
@@ -516,21 +517,80 @@
   </div>
 </section>
 
-<!-- 8. CIERRE -->
-<section id="cierre" aria-labelledby="t-cierre">
+<!-- 8. PRUEBA DE USABILIDAD CON LA DEMO -->
+<section id="prueba-demo" aria-labelledby="t-prueba-demo">
   <div class="contenedor">
-    <h2 id="t-cierre"><span class="num">8.</span> Conclusiones y próximos pasos</h2>
-    <p>El proceso de diseño centrado en las personas permitió pasar de una necesidad cotidiana —recordar y priorizar múltiples responsabilidades— a una propuesta concreta de organización personal. La investigación orientó la definición del problema; la ideación generó alternativas; y las evaluaciones ayudaron a detectar dificultades de comprensión, retroalimentación y edición antes de consolidar la demo.</p>
-    <div class="decision">
-      <p><strong>Aprendizaje principal:</strong> una herramienta de organización no debe limitarse a almacenar tareas. También tiene que ayudar a decidir qué hacer primero, permitir corregir las sugerencias y comunicar con claridad el resultado de cada acción.</p>
+    <h2 id="t-prueba-demo"><span class="num">8.</span> Prueba de usabilidad con la demo</h2>
+    <p class="bajada">Esta sección diferencia la evidencia de la prueba con wireframes de la revisión funcional de la demo. No se trasladan resultados de una versión a otra.</p>
+
+    <div class="pendiente">
+      <p><strong>Alcance de la evidencia disponible.</strong> El informe adjunto registra una prueba con <strong>3 participantes sobre wireframes</strong>, realizada el 3 de noviembre de 2026. Esa evidencia se presenta en la sección 6 y no corresponde a sesiones con la demo funcional. En los materiales disponibles no hay registros de sesiones de usuarios con la demo; por eso no se atribuyen a esta versión tiempos, errores, SEQ ni puntuaciones SUS que no fueron medidos.</p>
     </div>
-    <h3>Mejoras para una siguiente versión</h3>
+
+    <h3>Estado de la evaluación final</h3>
+    <div class="tabla-scroll">
+      <table>
+        <caption>Datos disponibles para la prueba con la demo</caption>
+        <thead><tr><th scope="col">Indicador solicitado</th><th scope="col">Estado de la evidencia</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Participantes</th><td>No hay sesiones con la demo documentadas en los archivos disponibles. La prueba con wireframes contó con 3 participantes.</td></tr>
+          <tr><th scope="row">Completitud por tarea</th><td>No medida con la demo.</td></tr>
+          <tr><th scope="row">Tiempo y errores por tarea</th><td>No medidos con la demo.</td></tr>
+          <tr><th scope="row">SEQ (escala 1–7)</th><td>No registrado para la demo. En la prueba con wireframes sí se registró facilidad promedio por tarea.</td></tr>
+          <tr><th scope="row">SUS</th><td>No administrado en la evidencia disponible. El valor 4,3/5 del informe de wireframes es satisfacción general y no puede convertirse en una puntuación SUS.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Hallazgos de la revisión funcional interna</h3>
+    <p>Además de la prueba con wireframes, el equipo revisó la demo publicada para identificar puntos que conviene comprobar con usuarios. Los siguientes hallazgos son de inspección interna, no resultados de participantes:</p>
+    <div class="tabla-scroll">
+      <table>
+        <caption>Observaciones internas y acciones recomendadas</caption>
+        <thead><tr><th scope="col">Observación</th><th scope="col">Impacto estimado</th><th scope="col">Acción recomendada</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Tocar el texto de una tarea no la completa directamente; se debe usar el checkbox o la acción disponible en el detalle.</th><td>Menor (2), provisional; requiere validación con usuarios.</td><td>Ampliar el área interactiva de la fila o hacer más evidente el control de completado.</td></tr>
+          <tr><th scope="row">La demo utiliza una fecha de referencia fija para mostrar el calendario y las tareas de ejemplo.</th><td>Menor (2), provisional; puede confundir al probarla en otra fecha.</td><td>Tomar la fecha del dispositivo y actualizar dinámicamente los ejemplos.</td></tr>
+          <tr><th scope="row">Algunas etiquetas de dificultad y sus colores no coinciden por completo con el sistema de diseño documentado.</th><td>Cosmético (1), provisional.</td><td>Unificar nombres, colores y estados con la guía visual acordada.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Cambios y validaciones pendientes</h3>
     <ul>
-      <li>Actualizar la fecha de referencia automáticamente desde el dispositivo y revisar las fechas de ejemplo.</li>
-      <li>Ampliar el área táctil de las tareas para que se puedan completar desde toda la fila.</li>
-      <li>Alinear los colores y las etiquetas de dificultad con el sistema de diseño definido.</li>
-      <li>Integrar un servicio real de IA, notificaciones del sistema y almacenamiento sincronizado, si el alcance futuro lo requiere.</li>
+      <li>Realizar sesiones con participantes del perfil objetivo que no hayan participado en las pruebas anteriores, conforme al plan de la sección 6.</li>
+      <li>Registrar para cada tarea si se completó de forma autónoma, con asistencia o si no se completó; medir tiempo, errores y SEQ.</li>
+      <li>Aplicar el cuestionario SUS completo al terminar cada sesión y calcular su puntuación a partir de las diez respuestas.</li>
+      <li>Priorizar los problemas observados, corregir los de severidad 3 y 4 o justificar por qué no se corrigen, y guardar capturas reales del antes y después.</li>
     </ul>
+    <p><strong>Nota metodológica:</strong> la consigna establece al menos 5 participantes nuevos para la prueba con la demo. La cantidad y los resultados deben reflejar las sesiones efectivamente realizadas; los participantes de la prueba con wireframes no se cuentan como participantes de la prueba final.</p>
+  </div>
+</section>
+
+<!-- 9. REFLEXIÓN FINAL -->
+<section id="reflexion" aria-labelledby="t-reflexion">
+  <div class="contenedor">
+    <h2 id="t-reflexion"><span class="num">9.</span> Reflexión final</h2>
+    <h3>Qué aprendimos</h3>
+    <p>El proceso mostró que organizar tareas no consiste solamente en guardarlas: la aplicación debe ayudar a priorizar, permitir corregir las sugerencias y comunicar claramente qué ocurrió después de cada acción. La prueba con wireframes permitió detectar dificultades que no habían aparecido durante la inspección, especialmente en la edición de la propuesta y en la interacción con el control de completado.</p>
+
+    <h3>Qué haríamos distinto</h3>
+    <p>Involucraríamos a usuarios del perfil objetivo en más momentos del proceso, probaríamos los flujos críticos antes de cerrar la alta fidelidad y reservaríamos tiempo específico para evaluar la demo publicada, registrar métricas y documentar las correcciones con capturas comparativas.</p>
+
+    <h3>Límites del producto</h3>
+    <ul>
+      <li>Los datos se guardan localmente en el navegador y no se sincronizan entre dispositivos.</li>
+      <li>La función denominada asistente inteligente simula sugerencias mediante reglas y palabras clave; no consulta un modelo de lenguaje externo.</li>
+      <li>Los avisos se representan en la interfaz, pero no generan notificaciones nativas del sistema operativo.</li>
+      <li>La validación documentada con usuarios corresponde a wireframes; la prueba final con la demo debe completarse para obtener métricas de esa versión.</li>
+    </ul>
+
+    <h3>Uso de IA y decisiones del equipo</h3>
+    <p>En la demo, la experiencia de asistente se representa mediante reglas locales y palabras clave, no mediante una conexión a un servicio externo de IA. El equipo conserva la responsabilidad de definir el problema, seleccionar los requisitos, priorizar los flujos y decidir qué cambios incorporar a partir de la evidencia de investigación y evaluación. La propuesta automática debe poder revisarse y corregirse por la persona usuaria, sin tratar sus sugerencias como decisiones infalibles.</p>
+
+    <div class="decision">
+      <p><strong>Conclusión:</strong> el proyecto logró transformar hallazgos de investigación en una propuesta interactiva y documentar una primera ronda de evaluación con wireframes. El siguiente paso para cerrar el ciclo de diseño es validar la demo con usuarios, medir la experiencia y usar esos resultados para priorizar la siguiente iteración.</p>
+    </div>
   </div>
 </section>
   
