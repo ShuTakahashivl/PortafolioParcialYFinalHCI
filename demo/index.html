@@ -7,15 +7,11 @@
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#10141c;--card:#1a2130;--tx:#e8ecf4;--mut:#9aa6ba;--pri:#6c9be0;--bd:#2c364a}}
 :root[data-theme=dark]{--bg:#10141c;--card:#1a2130;--tx:#e8ecf4;--mut:#9aa6ba;--pri:#6c9be0;--bd:#2c364a}
 *{box-sizing:border-box}html,body{height:100%;margin:0}
-body{background:var(--bg);color:var(--tx);font:14px/1.4 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;display:flex;gap:24px;padding:16px;justify-content:center}
-aside{width:280px;flex:none;background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px;overflow-y:auto;max-height:calc(100vh - 32px)}
-aside h1{font-size:16px;margin:0 0 4px}aside p{color:var(--mut);margin:0 0 12px;font-size:12.5px}
-.t{display:block;width:100%;text-align:left;background:none;border:1px solid var(--bd);color:var(--tx);border-radius:10px;padding:9px 11px;margin:0 0 8px;cursor:pointer;font:inherit}
-.t:hover,.t.on{border-color:var(--pri);background:color-mix(in srgb,var(--pri) 10%,transparent)}
-.t b{display:block;color:var(--pri);font-size:12px}.t small{color:var(--mut);font-size:11.5px}
-.sb{display:block;width:100%;padding:8px;border-radius:8px;border:1px solid var(--bd);background:none;color:var(--tx);cursor:pointer;font:inherit;margin:6px 0 0}
-aside label{display:flex;gap:8px;align-items:center;margin-top:10px;font-size:12.5px;cursor:pointer}
-#ph{width:390px;height:min(800px,calc(100vh - 32px));background:#fff;color:#1b2433;border-radius:28px;box-shadow:0 10px 40px rgba(0,0,0,.28);display:flex;flex-direction:column;overflow:hidden;position:relative;flex:none;font-size:14px}
+body{background:var(--bg);color:var(--tx);font:14px/1.4 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;display:flex;flex-direction:column;align-items:center;gap:12px;padding:16px;min-height:100dvh;height:auto}
+.demo-controls{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px;width:min(580px,100%);flex:none}
+.demo-controls .sb,.demo-controls label{display:flex;align-items:center;justify-content:center;gap:6px;padding:9px 12px;min-height:42px;border:1px solid var(--bd);border-radius:9px;background:var(--card);color:var(--tx);font:inherit;cursor:pointer}
+.demo-controls :focus-visible{outline:3px solid var(--pri);outline-offset:2px}
+#ph{width:min(390px,100%);height:clamp(440px,calc(100dvh - 136px),800px);background:#fff;color:#1b2433;border-radius:28px;box-shadow:0 10px 40px rgba(0,0,0,.28);display:flex;flex-direction:column;overflow:hidden;position:relative;flex:none;font-size:14px}
 #ph *{font-family:inherit}
 .top{display:flex;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid #eef0f4;font-weight:700;font-size:16px;color:#1b2433;flex:none}
 .top .ti{flex:1}.top>button{background:none;border:0;color:#2457a6;cursor:pointer;display:flex;padding:0}
@@ -45,7 +41,7 @@ aside label{display:flex;gap:8px;align-items:center;margin-top:10px;font-size:12
 .cal{display:grid;grid-template-columns:repeat(7,1fr);text-align:center;gap:2px;font-size:13px}.cal b{font-size:11px;color:#6b778c}
 .cal button{border:0;background:none;padding:4px 0;border-radius:50%;cursor:pointer;color:#1b2433;font-size:13px;min-height:38px}.cal .td{outline:2px solid #2457a6}.cal .sl{background:#1b2433;color:#fff}.cal small{display:block;font-size:9px;color:#2457a6;height:10px}.cal .sl small{color:#fff}
 .spin{width:44px;height:44px;border:4px solid #dbe5f7;border-top-color:#2457a6;border-radius:50%;animation:sp 1s linear infinite;margin:120px auto 16px}@keyframes sp{to{transform:rotate(360deg)}}
-@media(max-width:820px){body{flex-direction:column;padding:8px;gap:8px}aside{width:auto;max-height:30vh;flex:none}#ph{width:100%;max-width:420px;margin:0 auto;height:auto;flex:1;min-height:440px}}
+@media(max-width:600px){body{padding:8px;gap:10px}#ph{width:100%;max-width:420px}.demo-controls{max-width:420px}.demo-controls .sb,.demo-controls label{font-size:13px;padding:8px 10px}}
 #ph :focus-visible{outline:3px solid #2457a6;outline-offset:2px}
 .calendar-search{margin:4px 0 14px}
 .calendar-search .lb{margin:0 0 6px}
@@ -66,15 +62,12 @@ aside label{display:flex;gap:8px;align-items:center;margin-top:10px;font-size:12
 #ph .cal-search-results h3{margin-top:8px}
 .difficulty-edit{width:auto;margin:0;min-height:42px}
 </style></head><body>
-<aside>
-<h1>App de tareas con IA</h1>
-<p>Prototipo funcional. Elige una tarea para empezar y úsalo como una app real: escribe, marca, guarda, edita y elimina.</p>
-<div id="tl"></div>
-<label><input type="checkbox" id="fl"> La IA falla en el próximo intento</label>
-<button class="sb" id="sim">🔔 Ver diseño del aviso (Tarea 3)</button>
+<main id="ph" aria-label="Aplicación móvil de organización personal"></main>
+<div class="demo-controls" role="group" aria-label="Controles de demostración">
+<button class="sb" id="sim">🔔 Ver diseño del aviso</button>
 <button class="sb" id="rs">↺ Reiniciar datos</button>
-</aside>
-<div id="ph"></div>
+<label><input type="checkbox" id="fl"> La IA falla en el próximo intento</label>
+</div>
 <script>
 const $=i=>document.getElementById(i),pad=n=>String(n).padStart(2,'0');
 const now=new Date(),TODAY=now.getFullYear()+'-'+pad(now.getMonth()+1)+'-'+pad(now.getDate()),DN=['Domingo','Lunes','Martes','Miércoles','Jueves','Viernes','Sábado'],MN=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
@@ -207,15 +200,8 @@ $('ph').addEventListener('click',e=>{const el=e.target.closest('[data-a]');if(!e
 const upd=e=>{const el=e.target;if(el.id==='cal-search'){updateCalSearch(el.value);return}const k=el.dataset.k;if(!k)return;const v=el.type==='checkbox'?el.checked:el.value;if(k.indexOf('ia.')===0)S.ia[k.slice(3)]=v;else S.draft[k]=v;if(el.type==='checkbox'||el.type==='date')R()};
 $('ph').addEventListener('input',upd);$('ph').addEventListener('change',upd);
 
-const T=[['Tarea 1','Anotar una tarea con su fecha y qué tan difícil es','Toca “Añadir tarea”, llena los datos y elige un aviso.',()=>A.tab('hoy')],
-['Tarea 2','Saber qué tengo que hacer primero hoy','Mira la tarjeta marcada “Empieza por esta”; marca tareas como hechas.',()=>A.tab('hoy')],
-['Tarea 4','Cambiar la fecha o la dificultad de una tarea','Toca “Editar” en una tarea y guarda los cambios.',()=>A.tab('hoy')],
-['Tarea 5','Registrar una tarea con mis palabras y que la IA decida la prioridad','Escribe o usa una sugerencia y genera la propuesta.',()=>{S.hist=['hoy'];S.scr='ia';S.errs={};R()}],
-['Tarea 6','Corregir la prioridad que sugirió la IA','Toca “Cambiar prioridad”, elige otra y aplícala.',()=>{S.prop={n:'Estudiar Álgebra para el parcial',d:add(TODAY,4),df:'Alta',ai:'Alta',av:'2d',ac:'',manual:false};S.hist=['hoy'];S.scr='prop';R()}]];
 A.sim=()=>{const t=tasks.filter(t=>!t.done&&t.av!=='none').sort((a,b)=>a.d.localeCompare(b.d))[0]||tasks[0];if(t)S.alertId=t.id;S.hist=['hoy'];S.scr='alerta';R()};
-$('tl').innerHTML=T.map((t,i)=>`<button class="t" data-i="${i}"><b>${t[0]}</b>${t[1]}<br><small>${t[2]}</small></button>`).join('');
-$('tl').onclick=e=>{const b=e.target.closest('.t');if(!b)return;document.querySelectorAll('.t').forEach(x=>x.classList.toggle('on',x===b));S.toast='';S.modal=0;S.hist=[];T[b.dataset.i][3]()};
-$('sim').onclick=()=>{S.modal=0;A.sim()};
+$('sim').onclick=()=>{S.modal=0;S.toast='';A.sim()};
 $('fl').onchange=e=>{S.fail=e.target.checked};
 $('rs').onclick=()=>{tasks=seed();sv();S.ia={text:'',auto:true};S.modal=0;S.toast='';S.hist=[];S.scr='hoy';R()};
 R();
