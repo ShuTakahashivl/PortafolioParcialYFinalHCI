@@ -2,8 +2,9 @@
 
 **Proyecto:** Aplicación Móvil de Organización Personal  
 **Asignatura:** Human-Computer Interaction — FIUNI  
-**Fecha de revisión:** 15/12/2026  
-**Demo revisada:** https://sebastianjhuliano.github.io/Prototipo/
+**Fecha de revisión original:** 15/12/2026  
+**Demo revisada:** https://sebastianjhuliano.github.io/Prototipo/  
+**Versión de código contrastada:** [`8ef271d` — implementación de la demo](https://github.com/sebastianJhuliano/Prototipo/blob/8ef271da495e528552c05f3f70a223f0f6a1eb4c/index.html)
 
 ## 1. Objetivo
 
@@ -13,19 +14,20 @@ Revisar los flujos principales del prototipo publicado para comprobar qué accio
 
 Se realizó una revisión funcional de las pantallas, controles, validaciones, navegación y lógica implementada en el prototipo. Se organizaron los escenarios según las tareas centrales del producto: crear, consultar, priorizar, editar, completar y eliminar tareas.
 
-Este informe documenta una inspección técnica de la implementación. Los resultados de uso se presentan en el [informe de la prueba con cinco participantes](08-prueba-usabilidad-demo.html).
+Este informe documenta una inspección técnica de la implementación, complementada con un contraste del código fuente de la versión enlazada. La prueba con usuarios se documenta en el [anexo 8](08-prueba-usabilidad-demo.html).
 
 ## 3. Escenarios revisados
 
 | Escenario | Comportamiento implementado | Evaluación |
 |---|---|---|
 | Crear una tarea manualmente | Permite ingresar nombre y fecha límite, seleccionar dificultad y configurar un aviso. Valida nombre y fecha y guarda la tarea en el navegador. | Implementado; validaciones básicas. |
-| Consultar tareas del día | Separa pendientes y completadas, ordena las pendientes por dificultad y fecha y destaca la primera. | Parcial; el orden se basa en reglas fijas y no explica el criterio de recomendación. |
-| Consultar calendario | Permite cambiar de mes, seleccionar una fecha y consultar las tareas asociadas. | Parcial; la fecha de referencia está fijada en 26/10/2026. |
-| Configurar un aviso | Ofrece opciones sin aviso, uno o dos días antes y una fecha elegida. | Parcial; guarda la preferencia, pero no programa notificaciones nativas. La alerta y la acción de posponer son simuladas dentro de la interfaz. |
+| Consultar tareas en Hoy | Separa todas las tareas pendientes y completadas, ordena las pendientes primero por dificultad y luego por fecha límite, y destaca la primera. | Parcial; la lista y el progreso incluyen todas las fechas. El criterio de recomendación se basa en reglas fijas. |
+| Consultar calendario | Permite cambiar de mes, seleccionar una fecha y consultar las tareas asociadas. | Parcial; la fecha de referencia corresponde al 26/10/2026 y el calendario se abre en octubre de 2026. |
+| Buscar una tarea por nombre | Hay un ícono de lupa en el encabezado de Hoy. La navegación disponible permite localizar tareas recorriendo la lista o el calendario por fecha. | La lupa es un elemento visual sin acción de búsqueda. |
+| Configurar un aviso | Ofrece opciones sin aviso, uno o dos días antes y una fecha elegida. Los avisos tienen una hora fija de 9:00. | Parcial; guarda la preferencia y representa la alerta y la acción de posponer dentro de la interfaz. |
 | Crear a partir de una descripción | Interpreta palabras clave y referencias sencillas a fechas para proponer título, fecha y dificultad. | Parcial; puede fallar con expresiones complejas o varios pendientes en un mismo texto. |
 | Editar una tarea | Abre el formulario con los datos existentes y actualiza la tarea al guardar. | Implementado. |
-| Corregir dificultad o prioridad | Permite seleccionar Alta, Media o Baja y aplicar el cambio. | Implementado. |
+| Corregir dificultad o prioridad | Permite seleccionar Alta, Media o Baja desde el formulario o desde el detalle, y corregir la prioridad sugerida por el asistente. | Implementado. La dificultad y la prioridad utilizan el mismo valor interno, aunque se presentan con nombres distintos. |
 | Marcar como completada | Cambia el estado, actualiza las vistas y el indicador de progreso y guarda el cambio. | Implementado. |
 | Eliminar una tarea | Solicita confirmación antes de quitar el registro. | Implementado. |
 
@@ -35,7 +37,7 @@ Este informe documenta una inspección técnica de la implementación. Los resul
 
 La implementación utiliza la fecha 2026-10-26 como referencia para la vista Hoy, el calendario inicial y los cálculos de fechas sugeridas. Las tareas de ejemplo también pertenecen a octubre de 2026. Al utilizar la demo en otra fecha, las referencias relativas pueden quedar desactualizadas.
 
-**Recomendación:** obtener la fecha actual del dispositivo y generar las tareas de ejemplo en relación con esa fecha.
+**Recomendación:** obtener la fecha actual del dispositivo, ajustar el año y la fecha inicial del calendario, generar las tareas de ejemplo con fechas relativas y definir si Hoy debe mostrar el progreso del día o el progreso global.
 
 ### 4.2 Interpretación limitada de descripciones — impacto medio
 
@@ -61,23 +63,31 @@ Las tareas se guardan mediante el almacenamiento local del navegador. Esto permi
 
 **Recomendación:** evaluar almacenamiento con copia de seguridad y sincronización si el alcance del producto lo requiere.
 
+### 4.6 Localización de tareas y edición de dificultad — prioridad de diseño
+
+La lupa del encabezado de Hoy carece de una acción de búsqueda. En el calendario, la consulta se realiza por fecha y la tarjeta presenta la acción Ver detalle. En la pantalla de detalle, Dificultad tiene una acción Cambiar que abre una pantalla titulada Cambiar prioridad. Estas decisiones ofrecen pistas para revisar la claridad de la navegación y de los términos usados.
+
+**Recomendación:** incorporar búsqueda por nombre, destacar las tareas correspondientes a la fecha seleccionada y utilizar una etiqueta coherente para cambiar la dificultad. Estas propuestas se relacionan con los resultados de los participantes P2 y P4 del anexo 8.
+
 ## 5. Evidencias visuales
 
-Las capturas del repositorio documentan las pantallas revisadas:
+Las siguientes imágenes del prototipo de alta fidelidad sirven como referencias del diseño de las pantallas:
 
-- Vista Hoy: img/af-t1-hoy.jpg.
-- Formulario de nueva tarea: img/af-t1-nueva-tarea.jpg.
-- Calendario: img/af-t2-calendario.jpg.
-- Edición de tarea: img/af-t4-editar.jpg.
-- Aviso simulado: img/af-t3-aviso-sonando.jpg.
-- Cambio de prioridad: img/af-t6-cambiar-prioridad.jpg.
+- [Vista Hoy](../img/af-t1-hoy.jpg).
+- [Formulario de nueva tarea](../img/af-t1-nueva-tarea.jpg).
+- [Calendario](../img/af-t2-calendario.jpg).
+- [Edición de tarea](../img/af-t4-editar.jpg).
+- [Aviso de tarea](../img/af-t3-aviso-sonando.jpg).
+- [Cambio de prioridad](../img/af-t6-cambiar-prioridad.jpg).
 
-Estas imágenes documentan la interfaz implementada; no son registros de sesiones con usuarios ni capturas de correcciones posteriores a una prueba.
+La evidencia de implementación puede consultarse en la [demo publicada](https://sebastianjhuliano.github.io/Prototipo/) y en su [código fuente de referencia](https://github.com/sebastianJhuliano/Prototipo/blob/8ef271da495e528552c05f3f70a223f0f6a1eb4c/index.html).
 
 ## 6. Alcance de las métricas
 
-La revisión funcional permite identificar acciones implementadas, validaciones y limitaciones de la lógica. Las métricas de completitud, tiempo, errores, facilidad y SUS de los cinco participantes se encuentran en el [anexo de la prueba de usabilidad](08-prueba-usabilidad-demo.html).
+Los resultados de la prueba de usabilidad complementan la inspección: 18 de 20 intentos se completaron sin ayuda, la facilidad media fue de 6,15/7 y el SUS medio fue de 86/100. P2 requirió asistencia para localizar la exposición en el calendario y P4 para cambiar su dificultad. Ambos flujos registraron un error cada uno. P1, P4 y P5 también sugirieron mejorar la búsqueda.
+
+Estas observaciones orientan la revisión de la navegación, búsqueda y edición. Los detalles de los veinte intentos, las respuestas SUS y las propuestas se encuentran en el [anexo de la prueba de usabilidad](08-prueba-usabilidad-demo.html).
 
 ## 7. Conclusión
 
-La demo implementa los flujos principales de creación, consulta, edición, priorización, completado y eliminación de tareas. Las limitaciones más importantes se relacionan con la fecha fija de referencia, el alcance de la interpretación automática, los avisos simulados y la ausencia de sincronización. Estos hallazgos ofrecen una base concreta para priorizar una siguiente iteración del prototipo.
+La demo implementa los flujos principales de creación, consulta, edición, priorización, completado y eliminación de tareas. La revisión técnica y las sesiones con usuarios orientan la siguiente iteración hacia una navegación más clara del calendario, la búsqueda por nombre y la edición de dificultad. La fecha fija de referencia, los avisos simulados, la interpretación automática por reglas y el almacenamiento local describen el alcance del prototipo.
