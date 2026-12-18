@@ -12,7 +12,7 @@ Portafolio final del proyecto de **Human-Computer Interaction** (FIUNI, 2026): p
 ## Enlaces de la entrega final
 
 - **Portafolio publicado:** https://shutakahashivl.github.io/PortafolioParcialYFinalHCI/
-- **Prototipo de alta fidelidad (Figma):** https://www.figma.com/design/nhPlANoN5DfQwIHJNg5IWS
+- **Prototipo de alta fidelidad (Figma):** https://www.figma.com/proto/eI4b4ECr7FSKkF1MZ0H7qq/HCI?node-id=8-1007&p=f&t=YPm93HIUNypR2kUf-1&scaling=min-zoom&content-scaling=fixed&page-id=3%3A2&starting-point-node-id=8%3A1007&show-proto-sidebar=1
 - **Demo funcional mejorada:** https://shutakahashivl.github.io/PortafolioParcialYFinalHCI/demo/
 - **Demo original sometida a prueba:** https://sebastianjhuliano.github.io/Prototipo/
 - **Video de demostración:** https://youtu.be/faEXpZ55lS8
