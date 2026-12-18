@@ -20,7 +20,7 @@
       <li><strong>Para quién</strong>Estudiantes universitarios que combinan cursada, entregas y responsabilidades personales</li>
       <li><strong>Integrantes</strong>Gabriel Bolla · Tobías Huber · Sebastián Setrini · Shu Takahashi</li>
       <li><strong>Prototipo</strong><a href="https://www.figma.com/design/nhPlANoN5DfQwIHJNg5IWS" target="_blank" rel="noopener noreferrer">Ver el prototipo de alta fidelidad en Figma</a></li>
-      <li><strong>Demo funcional</strong><a href="https://sebastianjhuliano.github.io/Prototipo/" target="_blank" rel="noopener noreferrer">Probar la aplicación interactiva</a></li>
+      <li><strong>Demo funcional</strong><a href="demo/" target="_blank" rel="noopener noreferrer">Probar la aplicación interactiva</a></li>
       <li><strong>Video de demostración</strong><a href="https://youtu.be/faEXpZ55lS8" target="_blank" rel="noopener noreferrer">Ver el recorrido en video</a></li>
     </ul>
     <div class="galeria-portada">
@@ -404,7 +404,7 @@
         <li><strong>Resuelto:</strong> las opciones de aviso se presentan como controles seleccionables y la pantalla Hoy muestra retroalimentación al guardar o completar una tarea.</li>
         <li><strong>Parcial:</strong> una tarea se completa desde el checkbox o desde el botón del detalle/aviso; tocar directamente el texto de la fila todavía no activa la acción.</li>
         <li><strong>Por ajustar:</strong> las etiquetas de dificultad conservan fondos de color. La pantalla Nueva tarea también mantiene las opciones Alta, Media y Baja; conviene confirmar que esa nomenclatura coincide con el sistema de diseño acordado.</li>
-        <li><strong>Limitación detectada:</strong> la demo fija la fecha actual en 26/10/2026, por lo que el calendario y las fechas de ejemplo quedan desactualizados cuando se utiliza en otra fecha.</li>
+        <li><strong>Mejora incorporada:</strong> la versión probada fijaba la fecha en 26/10/2026. En la versión posterior a la prueba, el calendario y las tareas de ejemplo se inicializan con la fecha del dispositivo.</li>
       </ul>
     </div>
     <p><a href="https://www.figma.com/design/nhPlANoN5DfQwIHJNg5IWS">Abrir todas las pantallas (wireframes y alta fidelidad) en Figma</a>.</p>
@@ -493,9 +493,11 @@
     <p class="bajada">La demo permite recorrer los flujos principales de la aplicación y observar cómo las decisiones de diseño se traducen en una experiencia interactiva.</p>
 
     <div class="acciones-demo">
-      <a class="boton-demo" href="https://sebastianjhuliano.github.io/Prototipo/" target="_blank" rel="noopener noreferrer">Abrir demo funcional ↗</a>
+      <a class="boton-demo" href="demo/" target="_blank" rel="noopener noreferrer">Abrir demo funcional mejorada ↗</a>
       <a class="boton-demo secundario" href="https://youtu.be/faEXpZ55lS8" target="_blank" rel="noopener noreferrer">Ver video de demostración ↗</a>
     </div>
+
+    <p>La versión actual incorpora las mejoras de navegación del calendario y de edición de dificultad derivadas de la prueba de usabilidad. El <a href="https://sebastianjhuliano.github.io/Prototipo/" target="_blank" rel="noopener noreferrer">prototipo original</a> y el video conservan el recorrido utilizado como referencia para la evaluación.</p>
 
     <div class="video-wrapper">
       <iframe src="https://www.youtube-nocookie.com/embed/faEXpZ55lS8" title="Video de demostración de la aplicación móvil de organización personal" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -506,7 +508,7 @@
       <li>Crear una tarea manualmente, asignar una fecha límite, indicar su dificultad y configurar un aviso.</li>
       <li>Describir pendientes con palabras propias y revisar una propuesta automática de tarea, fecha y prioridad.</li>
       <li>Editar tareas existentes y corregir la prioridad sugerida.</li>
-      <li>Consultar las tareas en las vistas Hoy y Calendario, marcar actividades como completadas y observar el progreso.</li>
+      <li>Consultar las tareas en Hoy y Calendario, buscarlas por nombre, saltar a su fecha y editarlas. Marcar actividades como completadas y observar el progreso.</li>
       <li>Recorrer la pantalla de aviso y simular las acciones de completar o posponer.</li>
     </ul>
 
@@ -529,7 +531,7 @@
     </div>
 
     <h3>Objetivo, participantes y procedimiento</h3>
-    <p>El objetivo fue observar si los usuarios podían completar el ciclo de una tarea académica con autonomía e identificar oportunidades de mejora en la navegación y edición. La prueba se relaciona con el <a href="#plan-prueba">plan de evaluación</a> y se concentró en cuatro actividades consecutivas en la <a href="https://sebastianjhuliano.github.io/Prototipo/" target="_blank" rel="noopener noreferrer">demo funcional</a>.</p>
+    <p>El objetivo fue observar si los usuarios podían completar el ciclo de una tarea académica con autonomía e identificar oportunidades de mejora en la navegación y edición. La prueba se relaciona con el <a href="#plan-prueba">plan de evaluación</a> y se concentró en cuatro actividades consecutivas en la <a href="https://sebastianjhuliano.github.io/Prototipo/" target="_blank" rel="noopener noreferrer">versión original de la demo</a>. Los resultados corresponden a esa versión.</p>
     <p>Participaron cinco estudiantes de 20 a 23 años de Administración de Empresas, Diseño Gráfico, Contabilidad e Ingeniería Comercial. Sus métodos habituales de organización incluyen notas en el celular, memoria, agenda, calendarios digitales y recordatorios. Los participantes no pertenecían al curso ni habían participado en las pruebas anteriores. Se utilizaron los códigos P1–P5 para proteger su identidad.</p>
     <p>Se explicó el propósito de la aplicación sin enseñar cómo utilizarla. Todos realizaron las cuatro actividades. Durante cada intento se registraron completitud, tiempo y cantidad de errores. Después de cada actividad calificaron su facilidad (SEQ) del 1 al 7, donde 7 indica mayor facilidad. Al finalizar respondieron los diez ítems del cuestionario SUS (1 a 5) y compartieron sus opiniones.</p>
 
@@ -582,11 +584,11 @@
     <p>La escala empleada es 1 (cosmético), 2 (menor), 3 (mayor) y 4 (bloqueante). Se asignó severidad 3 a ambos problemas por la necesidad de asistencia para completar la actividad. Los cinco participantes pudieron terminar el recorrido.</p>
     <div class="tabla-scroll">
       <table>
-        <caption>Problemas observados, frecuencia, severidad y propuesta</caption>
-        <thead><tr><th scope="col">Problema</th><th scope="col">Evidencia</th><th scope="col">Afectados</th><th scope="col">Severidad</th><th scope="col">Mejora propuesta</th></tr></thead>
+        <caption>Problemas observados, frecuencia, severidad y mejora aplicada</caption>
+        <thead><tr><th scope="col">Problema</th><th scope="col">Evidencia</th><th scope="col">Afectados</th><th scope="col">Severidad</th><th scope="col">Mejora aplicada</th></tr></thead>
         <tbody>
-          <tr><th scope="row">Localizar la exposición en el calendario</th><td>P2 necesitó ayuda, cometió 1 error, tardó 1:25 y calificó la facilidad con 4/7. El calendario obtuvo la menor facilidad media (5,2/7).</td><td>1 de 5 (P2)</td><td><span class="sev sev-3">3</span> Mayor</td><td>Destacar el día seleccionado y sus tareas, permitir encontrarlas por nombre y facilitar el regreso a la fecha actual.</td></tr>
-          <tr><th scope="row">Encontrar o comprender la edición de dificultad</th><td>P4 necesitó ayuda, cometió 1 error, tardó 1:30 y calificó la facilidad con 4/7. Mencionó dificultad inicial al editar.</td><td>1 de 5 (P4)</td><td><span class="sev sev-3">3</span> Mayor</td><td>Hacer visible la acción de editar, identificar el campo Dificultad y confirmar el valor actualizado al guardar.</td></tr>
+          <tr><th scope="row">Localizar la exposición en el calendario</th><td>P2 necesitó ayuda, cometió 1 error, tardó 1:25 y calificó la facilidad con 4/7. El calendario obtuvo la menor facilidad media (5,2/7).</td><td>1 de 5 (P2)</td><td><span class="sev sev-3">3</span> Mayor</td><td>Se incorporó búsqueda por nombre, acceso directo al día de la tarea, resaltado de la fecha seleccionada y regreso a Hoy.</td></tr>
+          <tr><th scope="row">Encontrar o comprender la edición de dificultad</th><td>P4 necesitó ayuda, cometió 1 error, tardó 1:30 y calificó la facilidad con 4/7. Mencionó dificultad inicial al editar.</td><td>1 de 5 (P4)</td><td><span class="sev sev-3">3</span> Mayor</td><td>Se incorporó la acción Editar tarea en el calendario, se unificó la etiqueta Cambiar dificultad y se confirmó el cambio al aplicar la selección.</td></tr>
         </tbody>
       </table>
     </div>
@@ -599,7 +601,7 @@
         <caption>Solicitudes de mejora expresadas en las opiniones finales</caption>
         <thead><tr><th scope="col">Mejora solicitada</th><th scope="col">Participantes</th><th scope="col">Propuesta</th></tr></thead>
         <tbody>
-          <tr><th scope="row">Búsqueda de tareas</th><td>3 de 5 (P1, P4, P5)</td><td>Buscar por nombre de tarea.</td></tr>
+          <tr><th scope="row">Búsqueda de tareas</th><td>3 de 5 (P1, P4, P5)</td><td>Búsqueda por nombre incorporada en la versión mejorada.</td></tr>
           <tr><th scope="row">Avisos y recordatorios</th><td>2 de 5 (P1, P3)</td><td>Elegir la hora del aviso y estudiar notificaciones del dispositivo.</td></tr>
           <tr><th scope="row">Notas en el detalle</th><td>2 de 5 (P1, P4)</td><td>Añadir un campo opcional de notas.</td></tr>
           <tr><th scope="row">Materias o categorías</th><td>2 de 5 (P4, P5)</td><td>Clasificar las tareas por materia.</td></tr>
@@ -608,17 +610,32 @@
       </table>
     </div>
 
-    <h3>Decisiones de diseño a partir de la prueba</h3>
-    <p>Se propone priorizar la localización de tareas en el calendario y la claridad del flujo de edición. En una siguiente iteración, conviene incorporar controles visibles para buscar por nombre y editar la dificultad, conservar los datos existentes al modificar una tarea y ofrecer confirmación al guardar. La búsqueda también responde a la sugerencia de tres participantes.</p>
-    <div class="grid-2">
-      <figure><a href="img/af-t2-calendario.jpg"><img src="img/af-t2-calendario.jpg" alt="Prototipo de alta fidelidad con calendario mensual, fecha seleccionada y lista de actividades."></a><figcaption>Referencia de diseño del calendario. Propuesta: reforzar la localización de tareas mediante navegación clara y búsqueda.</figcaption></figure>
-      <figure><a href="img/af-t4-editar.jpg"><img src="img/af-t4-editar.jpg" alt="Prototipo de alta fidelidad con formulario de edición de una tarea y selección de dificultad."></a><figcaption>Referencia de diseño del formulario de edición. Propuesta: hacer accesible la edición y confirmar el cambio de dificultad.</figcaption></figure>
+    <h3>Mejoras implementadas y evidencia antes/después</h3>
+    <p>Se aplicaron las dos correcciones de severidad 3 en la <a href="demo/" target="_blank" rel="noopener noreferrer">versión mejorada de la demo</a>. Las siguientes capturas se obtuvieron al reproducir los flujos con una exposición de ejemplo en las versiones original y mejorada.</p>
+
+    <div class="tarea">
+      <h4>1. Localizar una tarea en el calendario</h4>
+      <p>P2 necesitó asistencia para encontrar la exposición. La versión original exigía recorrer el calendario por fecha y la lupa de Hoy carecía de una acción de búsqueda. Ahora el campo de búsqueda permite encontrar tareas incluso escribiendo palabras sin tilde, muestra su fecha y ofrece acceso directo a la fecha correspondiente o a la edición. El calendario se inicia en la fecha actual y tiene un botón Hoy.</p>
+      <div class="antes-despues">
+        <div><h5>Antes</h5><div class="fila-img"><a href="img/calendario-antes.jpg"><img src="img/calendario-antes.jpg" alt="Calendario original con navegación mensual y lista de tareas de la fecha seleccionada, sin búsqueda por nombre."></a></div><p>Consulta manual por fecha.</p></div>
+        <div><h5>Después</h5><div class="fila-img"><a href="img/calendario-despues.jpg"><img src="img/calendario-despues.jpg" alt="Calendario mejorado mostrando un campo de búsqueda, el resultado Exposición de Historia y los botones Ver en calendario y Editar tarea."></a><a href="img/calendario-fecha.jpg"><img src="img/calendario-fecha.jpg" alt="Calendario mejorado con fecha actual, resaltado de la fecha seleccionada, cantidad de tareas y botón Hoy."></a></div><p>Búsqueda directa y salto a la fecha de la tarea.</p></div>
+      </div>
     </div>
 
-    <div class="decision">
-      <p><strong>Conclusión de la prueba.</strong> Los veinte intentos completados y el SUS de 86 muestran una experiencia favorable para las cuatro actividades estudiadas. Las dos situaciones de asistencia ayudan a priorizar las mejoras del calendario y la edición, mientras que la creación rápida y la presentación de prioridades son aspectos que conviene conservar.</p>
+    <div class="tarea">
+      <h4>2. Cambiar la dificultad de una tarea</h4>
+      <p>P4 necesitó asistencia al editar. Antes, el detalle mostraba Dificultad, pero el selector se titulaba Cambiar prioridad. En la nueva versión, la tarjeta del calendario tiene un botón Editar tarea, el detalle ofrece Cambiar dificultad y el selector mantiene esa denominación. Al aplicar el cambio se conserva el resto de los datos y se muestra una confirmación.</p>
+      <div class="antes-despues">
+        <div><h5>Antes</h5><div class="fila-img"><a href="img/dificultad-antes.jpg"><img src="img/dificultad-antes.jpg" alt="Selector original titulado Cambiar prioridad para una tarea ya creada."></a></div><p>El selector utilizaba otra denominación.</p></div>
+        <div><h5>Después</h5><div class="fila-img"><a href="img/dificultad-despues.jpg"><img src="img/dificultad-despues.jpg" alt="Selector mejorado titulado Cambiar dificultad, con Media seleccionada y botón Aplicar dificultad."></a><a href="img/dificultad-confirmada.jpg"><img src="img/dificultad-confirmada.jpg" alt="Detalle de la tarea con confirmación Dificultad actualizada y nivel Media."></a></div><p>Acciones explícitas y confirmación del valor guardado.</p></div>
+      </div>
     </div>
-    <p>Consultar los <a href="anexos/08-prueba-usabilidad-demo.html">registros anonimizados de las cinco sesiones, con los veinte intentos, respuestas SUS y opiniones finales</a>. La <a href="anexos/07-revision-funcional-demo.md">revisión funcional de la implementación</a> complementa estos resultados con hallazgos técnicos.</p>
+    <div class="decision"><p><strong>Verificación de las mejoras.</strong> Se comprobaron en el navegador la búsqueda por nombre, el acceso a la fecha encontrada, el regreso a Hoy, la edición y persistencia de la dificultad y la finalización de una tarea. También se comprobó que el asistente conserva su flujo de corrección de prioridad. Esta verificación funcional se realizó con una tarea de ejemplo. Las métricas de los cinco participantes corresponden a la prueba original.</p></div>
+
+    <div class="decision">
+      <p><strong>Conclusión de la prueba.</strong> Los veinte intentos completados y el SUS de 86 muestran una experiencia favorable para las cuatro actividades estudiadas. Las dos situaciones de asistencia orientaron las mejoras implementadas en el calendario y la edición. Se conservaron la creación rápida y la presentación de prioridades.</p>
+    </div>
+    <p>Consultar los <a href="anexos/08-prueba-usabilidad-demo.pdf">registros anonimizados de las cinco sesiones, con los veinte intentos, respuestas SUS y opiniones finales (PDF)</a>. La <a href="anexos/07-revision-funcional-demo.md">revisión funcional de la implementación</a> complementa estos resultados con hallazgos técnicos.</p>
   </div>
 </section>
 
@@ -644,7 +661,7 @@
     <p>El equipo utilizó herramientas de apoyo durante el proceso de ideación y desarrollo, pero conservó la responsabilidad de definir el problema, seleccionar los requisitos, priorizar los flujos y decidir qué cambios incorporar a partir de la evidencia disponible. Las sugerencias automáticas de la demo pueden revisarse y corregirse por la persona usuaria, sin tratarlas como decisiones infalibles.</p>
 
     <div class="decision">
-      <p><strong>Conclusión general:</strong> el proyecto transformó hallazgos de investigación en una propuesta interactiva y documentó la evolución desde papel y wireframes hasta una demo navegable. La prueba con cinco participantes obtuvo un 90% de autonomía, una facilidad media de 6,15/7 y un SUS de 86/100. El próximo paso de diseño es mejorar la localización de tareas y la edición de dificultad, y volver a medir la experiencia para comprobar si esas decisiones ayudan a los estudiantes.</p>
+      <p><strong>Conclusión general:</strong> el proyecto transformó hallazgos de investigación en una propuesta interactiva y documentó la evolución desde papel y wireframes hasta una demo navegable. La prueba con cinco participantes obtuvo un 90% de autonomía, una facilidad media de 6,15/7 y un SUS de 86/100. A partir de esas observaciones se implementaron y verificaron funcionalmente la búsqueda en el calendario y un flujo de edición de dificultad más claro.</p>
     </div>
   </div>
 </section>
@@ -656,7 +673,8 @@
     <h2>Anexos, demo y enlaces</h2>
     <ul>
       <li><a href="https://www.figma.com/design/nhPlANoN5DfQwIHJNg5IWS" target="_blank" rel="noopener noreferrer">Prototipo en Figma: wireframes y alta fidelidad</a></li>
-      <li><a href="https://sebastianjhuliano.github.io/Prototipo/" target="_blank" rel="noopener noreferrer">Demo funcional publicada</a></li>
+      <li><a href="demo/" target="_blank" rel="noopener noreferrer">Demo funcional mejorada</a></li>
+      <li><a href="https://sebastianjhuliano.github.io/Prototipo/" target="_blank" rel="noopener noreferrer">Demo original sometida a prueba</a></li>
       <li><a href="https://youtu.be/faEXpZ55lS8" target="_blank" rel="noopener noreferrer">Video de demostración</a></li>
       <li><a href="anexos/01-analisis-de-datos-empatizar.pdf">Análisis de datos de la encuesta y entrevistas (PDF)</a></li>
       <li><a href="anexos/02-presentacion-investigacion-y-definicion.pdf">Presentación «Domando el Caos»: investigación y definición (PDF)</a></li>
@@ -665,7 +683,7 @@
       <li><a href="anexos/05-prueba-usabilidad-wireframes.pdf">Prueba de usabilidad de los wireframes (PDF)</a></li>
       <li><a href="anexos/06-evaluacion-realizada-a-otro-equipo.pdf">Evaluación por inspección que hicimos a otro equipo (PDF)</a></li>
       <li><a href="anexos/07-revision-funcional-demo.md">Informe de revisión funcional exploratoria de la demo</a></li>
-      <li><a href="anexos/08-prueba-usabilidad-demo.html">Registros de la prueba de usabilidad con cinco participantes</a></li>
+      <li><a href="anexos/08-prueba-usabilidad-demo.pdf">Registros de la prueba de usabilidad con cinco participantes (PDF)</a></li>
     </ul>
     <p>Gabriel Bolla · Tobías Huber · Sebastián Setrini · Shu Takahashi — Human-Computer Interaction, FIUNI, 2026. Portafolio final.</p>
   </div>

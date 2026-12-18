@@ -14,7 +14,7 @@ Revisar los flujos principales del prototipo publicado para comprobar qué accio
 
 Se realizó una revisión funcional de las pantallas, controles, validaciones, navegación y lógica implementada en el prototipo. Se organizaron los escenarios según las tareas centrales del producto: crear, consultar, priorizar, editar, completar y eliminar tareas.
 
-Este informe documenta una inspección técnica de la implementación, complementada con un contraste del código fuente de la versión enlazada. La prueba con usuarios se documenta en el [anexo 8](08-prueba-usabilidad-demo.html).
+Este informe documenta la inspección técnica de la versión original evaluada, complementada con un contraste de su código fuente. La [versión mejorada de la demo](../demo/) incorpora las correcciones de calendario y edición descritas en el portafolio. La prueba con usuarios se documenta en el [anexo 8](08-prueba-usabilidad-demo.pdf).
 
 ## 3. Escenarios revisados
 
@@ -67,7 +67,7 @@ Las tareas se guardan mediante el almacenamiento local del navegador. Esto permi
 
 La lupa del encabezado de Hoy carece de una acción de búsqueda. En el calendario, la consulta se realiza por fecha y la tarjeta presenta la acción Ver detalle. En la pantalla de detalle, Dificultad tiene una acción Cambiar que abre una pantalla titulada Cambiar prioridad. Estas decisiones ofrecen pistas para revisar la claridad de la navegación y de los términos usados.
 
-**Recomendación:** incorporar búsqueda por nombre, destacar las tareas correspondientes a la fecha seleccionada y utilizar una etiqueta coherente para cambiar la dificultad. Estas propuestas se relacionan con los resultados de los participantes P2 y P4 del anexo 8.
+**Mejoras implementadas en la versión posterior a la prueba:** búsqueda por nombre, acceso directo a la fecha de cada resultado, fecha inicial dinámica, botón Hoy, acción Editar tarea en el calendario, etiqueta Cambiar dificultad y confirmación al aplicar el cambio. Las correcciones se relacionan con los resultados de P2 y P4 del anexo 8 y se verificaron funcionalmente en el navegador. Véase la [comparación antes/después](../index.html#prueba-demo).
 
 ## 5. Evidencias visuales
 
@@ -86,8 +86,8 @@ La evidencia de implementación puede consultarse en la [demo publicada](https:/
 
 Los resultados de la prueba de usabilidad complementan la inspección: 18 de 20 intentos se completaron sin ayuda, la facilidad media fue de 6,15/7 y el SUS medio fue de 86/100. P2 requirió asistencia para localizar la exposición en el calendario y P4 para cambiar su dificultad. Ambos flujos registraron un error cada uno. P1, P4 y P5 también sugirieron mejorar la búsqueda.
 
-Estas observaciones orientan la revisión de la navegación, búsqueda y edición. Los detalles de los veinte intentos, las respuestas SUS y las propuestas se encuentran en el [anexo de la prueba de usabilidad](08-prueba-usabilidad-demo.html).
+Estas observaciones orientan la revisión de la navegación, búsqueda y edición. Los detalles de los veinte intentos, las respuestas SUS y las propuestas se encuentran en el [anexo de la prueba de usabilidad](08-prueba-usabilidad-demo.pdf).
 
 ## 7. Conclusión
 
-La demo implementa los flujos principales de creación, consulta, edición, priorización, completado y eliminación de tareas. La revisión técnica y las sesiones con usuarios orientan la siguiente iteración hacia una navegación más clara del calendario, la búsqueda por nombre y la edición de dificultad. La fecha fija de referencia, los avisos simulados, la interpretación automática por reglas y el almacenamiento local describen el alcance del prototipo.
+La demo implementa los flujos principales de creación, consulta, edición, priorización, completado y eliminación de tareas. La revisión técnica y las sesiones con usuarios orientaron las correcciones de calendario, búsqueda por nombre y edición de dificultad que se implementaron en la versión mejorada. La fecha fija de referencia, los avisos simulados, la interpretación automática por reglas y el almacenamiento local describen el alcance del prototipo.
