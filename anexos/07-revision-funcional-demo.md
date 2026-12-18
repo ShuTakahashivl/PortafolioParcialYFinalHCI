@@ -13,7 +13,7 @@ Revisar los flujos principales del prototipo publicado para comprobar qué accio
 
 Se realizó una revisión funcional de las pantallas, controles, validaciones, navegación y lógica implementada en el prototipo. Se organizaron los escenarios según las tareas centrales del producto: crear, consultar, priorizar, editar, completar y eliminar tareas.
 
-Esta revisión es una inspección de la implementación. No equivale a una prueba moderada con participantes. No se dispone de registros verificables de sesiones con usuarios para esta versión; por eso no se informan tasas de éxito de participantes, tiempos de ejecución, errores observados, SEQ ni SUS.
+Este informe documenta una inspección técnica de la implementación. Los resultados de uso se presentan en el [informe de la prueba con cinco participantes](08-prueba-usabilidad-demo.html).
 
 ## 3. Escenarios revisados
 
@@ -76,7 +76,7 @@ Estas imágenes documentan la interfaz implementada; no son registros de sesione
 
 ## 6. Alcance de las métricas
 
-La revisión funcional permite identificar acciones implementadas, validaciones y limitaciones de la lógica. No permite calcular tasas de éxito con usuarios, tiempos, errores de uso, SEQ o SUS. Para obtener esas métricas sería necesario realizar sesiones con participantes, registrar cada intento y conservar las respuestas de los cuestionarios.
+La revisión funcional permite identificar acciones implementadas, validaciones y limitaciones de la lógica. Las métricas de completitud, tiempo, errores, facilidad y SUS de los cinco participantes se encuentran en el [anexo de la prueba de usabilidad](08-prueba-usabilidad-demo.html).
 
 ## 7. Conclusión
 

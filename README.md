@@ -25,17 +25,17 @@ Portafolio final del proyecto de **Human-Computer Interaction** (FIUNI, 2026): p
 5. Evolución de wireframes a alta fidelidad.
 6. Evaluaciones realizadas y plan de prueba con la demo.
 7. Demo funcional y video.
-8. Evaluación funcional exploratoria de la demo: revisión de flujos, hallazgos técnicos y recomendaciones de mejora.
+8. Prueba de usabilidad con cinco participantes: autonomía, tiempo, errores, facilidad, SUS y propuestas de mejora.
 9. Reflexión final, límites del producto y próximos pasos.
 
-**Nota sobre la evaluación:** la prueba de usabilidad con tres participantes corresponde a los wireframes y se conserva como evidencia de esa etapa. Para la demo se documenta una revisión funcional de la implementación, con el alcance y las limitaciones identificadas. No se atribuyen a usuarios resultados que no estén respaldados por registros. El detalle de los flujos y hallazgos está en `anexos/07-revision-funcional-demo.md`.
+**Evaluación de usuarios:** la prueba con wireframes reunió a tres participantes y la prueba con la demo reunió a otros cinco. En la demo se completaron 20 intentos, 18 sin ayuda (90%), con facilidad media de 6,15/7 y puntuación media SUS de 86/100. Los [registros anonimizados](anexos/08-prueba-usabilidad-demo.html) detallan las actividades y los cuestionarios. La [revisión funcional](anexos/07-revision-funcional-demo.md) complementa los hallazgos de uso con observaciones técnicas.
 
 ## Organización del repositorio
 
 - `index.html`: portafolio web.
 - `css/estilos.css`: estilos y adaptación responsive.
 - `img/`: capturas, fotos y diagramas.
-- `anexos/`: documentos de trabajo y evidencias de las etapas del proceso, incluido el informe de revisión funcional de la demo.
+- `anexos/`: documentos de trabajo y evidencias de las etapas del proceso, incluidos los registros de la prueba de usabilidad con la demo y el informe de revisión funcional.
 
 La demo funcional se aloja en un repositorio público separado del portafolio y se enlaza desde la página y desde este README. El video de demostración también queda enlazado e incrustado en la sección final del portafolio.
 

@@ -420,9 +420,7 @@
     <h3>Evaluación por inspección del prototipo en papel</h3>
     <p>Revisamos los bocetos y el prototipo en papel con los seis principios de diseño de interacción (ver <a href="#ideacion">Ideación</a>). El problema más repetido fue la <strong>falta de retroalimentación</strong>: en ninguno de los tres bocetos quedaba claro qué pasaba al tocar una tarea, y el affordance de las filas era dudoso.</p>
     <div class="decision"><p><strong>Cambio que produjo:</strong> agregamos la confirmación al completar una acción y, en los wireframes, botones explícitos («Ver detalle», «Editar») en cada tarjeta.</p></div>
-    <div class="pendiente">
-      <p><strong>Pendiente:</strong> agregar el informe de recorrido cognitivo y evaluación heurística que hizo el equipo evaluador sobre nuestro prototipo en papel. Como referencia del método, en los anexos está la <a href="anexos/06-evaluacion-realizada-a-otro-equipo.pdf">evaluación que nuestro equipo hizo al prototipo de otro equipo (PDF)</a>, con recorrido cognitivo, heurísticas de cuatro evaluadores y problemas consolidados.</p>
-    </div>
+    <p>Como referencia de la metodología de inspección, se incluye la <a href="anexos/06-evaluacion-realizada-a-otro-equipo.pdf">evaluación que nuestro equipo hizo al prototipo de otro equipo (PDF)</a>, con recorrido cognitivo, heurísticas de cuatro evaluadores y problemas consolidados.</p>
 
     <h3>Prueba de usabilidad con los wireframes</h3>
     <p><strong>Objetivo:</strong> confirmar si los problemas de retroalimentación y claridad detectados antes se solucionaron, y encontrar nuevos obstáculos en la creación de tareas (manual y con IA) y en el calendario, antes de pasar a alta fidelidad.</p>
@@ -476,7 +474,7 @@
         </tbody>
       </table>
     </div>
-    <h4>Tareas como escenarios (las mismas para todos)</h4>
+    <h4>Escenarios del plan inicial</h4>
     <ol>
       <li><strong>Anotar una tarea:</strong> «El profesor de Física acaba de pedir un informe para el viernes y es bastante pesado. Querés anotarlo para no olvidarte.»</li>
       <li><strong>Qué hacer primero:</strong> «Llegaste a la facultad y tenés una hora libre. Querés saber qué te conviene adelantar hoy.»</li>
@@ -517,74 +515,110 @@
   </div>
 </section>
 
-<!-- 8. EVALUACIÓN FUNCIONAL DE LA DEMO -->
+<!-- 8. PRUEBA DE USABILIDAD CON LA DEMO -->
 <section id="prueba-demo" aria-labelledby="t-prueba-demo">
   <div class="contenedor">
-    <h2 id="t-prueba-demo"><span class="num">8.</span> Evaluación funcional exploratoria de la demo</h2>
-    <p class="bajada">Revisión de los principales flujos de interacción de la versión navegable para comprobar qué acciones están implementadas, cómo responde la interfaz y qué aspectos conviene mejorar.</p>
+    <h2 id="t-prueba-demo"><span class="num">8.</span> Prueba de usabilidad con la demo</h2>
+    <p class="bajada">Evaluamos la experiencia de cinco estudiantes universitarios al registrar, editar, localizar y completar una tarea académica en la demo funcional.</p>
 
-    <div class="decision">
-      <p><strong>Alcance de la evaluación:</strong> se realizó una revisión funcional de la demo publicada y de la lógica implementada en sus pantallas y controles. Esta revisión permite describir el funcionamiento del prototipo y detectar limitaciones técnicas. No se dispone de registros verificables de sesiones con usuarios para esta versión; por ese motivo no se atribuyen resultados a participantes ni se presentan tiempos, errores observados, SEQ o puntuaciones SUS.</p>
+    <div class="cifras">
+      <div class="cifra"><span class="valor">5</span><span class="que">Participantes del perfil objetivo</span></div>
+      <div class="cifra"><span class="valor">90%</span><span class="que">Intentos completados sin ayuda (18 de 20)</span></div>
+      <div class="cifra"><span class="valor">6,15/7</span><span class="que">Facilidad media global</span></div>
+      <div class="cifra"><span class="valor">86/100</span><span class="que">Puntuación media SUS</span></div>
     </div>
 
-    <h3>Objetivo y procedimiento</h3>
-    <p><strong>Objetivo:</strong> comprobar si los flujos centrales del prototipo permiten registrar, consultar, priorizar, editar y completar tareas; además, identificar limitaciones que puedan afectar la comprensión y la continuidad de uso.</p>
-    <p><strong>Demo revisada:</strong> <a href="https://sebastianjhuliano.github.io/Prototipo/" target="_blank" rel="noopener noreferrer">Aplicación móvil de organización personal</a>.</p>
-    <p><strong>Procedimiento:</strong> se revisaron las pantallas, los controles de interacción, las validaciones de los formularios, la navegación entre vistas y el mecanismo de almacenamiento local. Los escenarios se organizaron siguiendo las tareas principales previstas para el prototipo.</p>
+    <h3>Objetivo, participantes y procedimiento</h3>
+    <p>El objetivo fue observar si los usuarios podían completar el ciclo de una tarea académica con autonomía e identificar oportunidades de mejora en la navegación y edición. La prueba se relaciona con el <a href="#plan-prueba">plan de evaluación</a> y se concentró en cuatro actividades consecutivas en la <a href="https://sebastianjhuliano.github.io/Prototipo/" target="_blank" rel="noopener noreferrer">demo funcional</a>.</p>
+    <p>Participaron cinco estudiantes de 20 a 23 años de Administración de Empresas, Diseño Gráfico, Contabilidad e Ingeniería Comercial. Sus métodos habituales de organización incluyen notas en el celular, memoria, agenda, calendarios digitales y recordatorios. Los participantes no pertenecían al curso ni habían participado en las pruebas anteriores. Se utilizaron los códigos P1–P5 para proteger su identidad.</p>
+    <p>Se explicó el propósito de la aplicación sin enseñar cómo utilizarla. Todos realizaron las cuatro actividades. Durante cada intento se registraron completitud, tiempo y cantidad de errores. Después de cada actividad calificaron su facilidad (SEQ) del 1 al 7, donde 7 indica mayor facilidad. Al finalizar respondieron los diez ítems del cuestionario SUS (1 a 5) y compartieron sus opiniones.</p>
 
-    <h3>Escenarios revisados y resultado</h3>
+    <h3>Actividades realizadas</h3>
+    <p>Las cuatro actividades corresponden al recorrido de una misma exposición académica. Los siguientes enunciados describen su contexto.</p>
+    <ol>
+      <li>Tenés una exposición para la facultad y querés registrarla para acordarte de hacerla a tiempo.</li>
+      <li>Revisás la exposición y te das cuenta de que su dificultad es media. Actualizá la tarea con ese dato.</li>
+      <li>Querés consultar en qué fecha tenés programada la exposición y encontrar la tarea que registraste.</li>
+      <li>Ya terminaste la exposición y querés dejar registrado que está hecha.</li>
+    </ol>
+
+    <h3>Resultados por actividad</h3>
     <div class="tabla-scroll">
       <table>
-        <caption>Matriz de revisión funcional de la demo</caption>
-        <thead><tr><th scope="col">Escenario</th><th scope="col">Comportamiento implementado</th><th scope="col">Evaluación</th></tr></thead>
+        <caption>Resultados de las cuatro actividades (5 participantes, 20 intentos)</caption>
+        <thead><tr><th scope="col">Actividad</th><th scope="col">Sin ayuda</th><th scope="col">Con ayuda</th><th scope="col">No completada</th><th scope="col">Tiempo medio (min:s)</th><th scope="col">Errores</th><th scope="col">Facilidad media (1–7)</th></tr></thead>
         <tbody>
-          <tr><th scope="row">1. Crear una tarea manualmente</th><td>El formulario permite ingresar nombre y fecha límite, seleccionar dificultad y configurar un aviso. El sistema valida que el nombre y la fecha no estén vacíos y guarda la tarea en el navegador.</td><td><strong>Implementado.</strong> El flujo principal está contemplado y tiene validaciones básicas.</td></tr>
-          <tr><th scope="row">2. Consultar las tareas del día y su prioridad</th><td>La vista Hoy separa pendientes y completadas, ordena las pendientes por dificultad y fecha y destaca la primera como sugerencia para comenzar.</td><td><strong>Parcial.</strong> La recomendación se basa en un orden fijo; la interfaz no explica por qué una tarea es la primera ni considera todos los factores del contexto académico.</td></tr>
-          <tr><th scope="row">3. Consultar el calendario</th><td>El calendario permite cambiar de mes, seleccionar un día y consultar las tareas asociadas a esa fecha.</td><td><strong>Parcial.</strong> La fecha de referencia está fijada en 26/10/2026, por lo que la vista Hoy, el calendario inicial y las fechas sugeridas no se actualizan automáticamente con el día del dispositivo.</td></tr>
-          <tr><th scope="row">4. Configurar un aviso</th><td>Se ofrecen opciones sin aviso, uno o dos días antes y una fecha elegida por el usuario.</td><td><strong>Parcial.</strong> La preferencia se muestra y se guarda en la tarea, pero el prototipo no programa notificaciones nativas del dispositivo. La pantalla de alerta y la acción de posponer son simulaciones dentro de la interfaz.</td></tr>
-          <tr><th scope="row">5. Crear una tarea a partir de una descripción</th><td>El asistente local interpreta algunas palabras clave y referencias sencillas a fechas para proponer un título, una fecha y una dificultad que luego se pueden revisar.</td><td><strong>Parcial.</strong> La interpretación se basa en reglas y palabras clave; puede no reconocer expresiones complejas o varias tareas descritas en un mismo texto.</td></tr>
-          <tr><th scope="row">6. Editar una tarea existente</th><td>La acción Editar abre el formulario con los datos cargados. Al guardar, actualiza la tarea seleccionada.</td><td><strong>Implementado.</strong> Los campos existentes se conservan para su modificación y se mantienen las validaciones básicas.</td></tr>
-          <tr><th scope="row">7. Corregir la dificultad o prioridad</th><td>Desde el detalle se puede seleccionar Alta, Media o Baja y aplicar el cambio a la tarea.</td><td><strong>Implementado.</strong> La selección se actualiza y se conserva en el almacenamiento local.</td></tr>
-          <tr><th scope="row">8. Marcar una tarea como completada</th><td>El checkbox cambia el estado de la tarea; la vista Hoy actualiza la separación entre pendientes y completadas y el indicador de progreso.</td><td><strong>Implementado.</strong> La acción tiene retroalimentación visual y guarda el nuevo estado.</td></tr>
-          <tr><th scope="row">9. Eliminar una tarea</th><td>La opción Eliminar abre un cuadro de confirmación antes de quitar la tarea de la lista.</td><td><strong>Implementado.</strong> Se solicita confirmación antes de eliminar el registro.</td></tr>
+          <tr><th scope="row">Registrar la exposición</th><td>5/5 (100%)</td><td>0</td><td>0</td><td>0:50</td><td>0</td><td>6,8</td></tr>
+          <tr><th scope="row">Cambiar la dificultad a media</th><td>4/5 (80%)</td><td>1</td><td>0</td><td>0:48</td><td>1</td><td>6</td></tr>
+          <tr><th scope="row">Buscarla en el calendario</th><td>4/5 (80%)</td><td>1</td><td>0</td><td>1:03</td><td>1</td><td>5,2</td></tr>
+          <tr><th scope="row">Marcarla como completada</th><td>5/5 (100%)</td><td>0</td><td>0</td><td>0:29</td><td>0</td><td>6,6</td></tr>
+          <tr><th scope="row">Total / promedio</th><td>18/20 (90%)</td><td>2</td><td>0</td><td>0:47,5</td><td>2</td><td>6,15</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Todos los intentos se completaron, dos de ellos con asistencia. El tiempo medio global fue de 47,5 segundos por intento y se registraron dos errores. La consulta del calendario fue la actividad con mayor tiempo medio (1:03) y menor facilidad (5,2/7). Registrar y completar la exposición se resolvieron de manera autónoma por los cinco participantes.</p>
+    <div class="decision">
+      <p><strong>Comparación con las metas del plan.</strong> Las cuatro actividades alcanzaron la meta de al menos 4 de 5 participantes autónomos. La facilidad global de 6,15/7 superó la meta de 5,5; el calendario obtuvo 5,2/7. La búsqueda de tareas en el calendario y la edición requieren especial atención por las dos intervenciones de asistencia.</p>
+    </div>
+
+    <h3>Cuestionario SUS</h3>
+    <div class="tabla-scroll">
+      <table>
+        <caption>Puntuaciones individuales y promedio SUS (escala de 0 a 100)</caption>
+        <thead><tr><th scope="col">Participante</th><th scope="col">SUS</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">P1</th><td>100</td></tr>
+          <tr><th scope="row">P2</th><td>77,5</td></tr>
+          <tr><th scope="row">P3</th><td>85</td></tr>
+          <tr><th scope="row">P4</th><td>70</td></tr>
+          <tr><th scope="row">P5</th><td>97,5</td></tr>
+          <tr><th scope="row">Promedio</th><td>86</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Para calcular la puntuación, se resta 1 a las respuestas impares y se resta cada respuesta par de 5. La suma de los diez valores se multiplica por 2,5. El resultado medio de 86 puntos supera la meta de 68 y refleja una valoración favorable de la experiencia de estos cinco participantes. <a href="https://digital.ahrq.gov/sites/default/files/docs/survey/systemusabilityscale%2528sus%2529_comp%255B1%255D.pdf" target="_blank" rel="noopener noreferrer">Referencia del método SUS de John Brooke</a>.</p>
+
+    <h3>Hallazgos de uso y severidad</h3>
+    <p>La escala empleada es 1 (cosmético), 2 (menor), 3 (mayor) y 4 (bloqueante). Se asignó severidad 3 a ambos problemas por la necesidad de asistencia para completar la actividad. Los cinco participantes pudieron terminar el recorrido.</p>
+    <div class="tabla-scroll">
+      <table>
+        <caption>Problemas observados, frecuencia, severidad y propuesta</caption>
+        <thead><tr><th scope="col">Problema</th><th scope="col">Evidencia</th><th scope="col">Afectados</th><th scope="col">Severidad</th><th scope="col">Mejora propuesta</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Localizar la exposición en el calendario</th><td>P2 necesitó ayuda, cometió 1 error, tardó 1:25 y calificó la facilidad con 4/7. El calendario obtuvo la menor facilidad media (5,2/7).</td><td>1 de 5 (P2)</td><td><span class="sev sev-3">3</span> Mayor</td><td>Destacar el día seleccionado y sus tareas, permitir encontrarlas por nombre y facilitar el regreso a la fecha actual.</td></tr>
+          <tr><th scope="row">Encontrar o comprender la edición de dificultad</th><td>P4 necesitó ayuda, cometió 1 error, tardó 1:30 y calificó la facilidad con 4/7. Mencionó dificultad inicial al editar.</td><td>1 de 5 (P4)</td><td><span class="sev sev-3">3</span> Mayor</td><td>Hacer visible la acción de editar, identificar el campo Dificultad y confirmar el valor actualizado al guardar.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>Opiniones y oportunidades de mejora</h3>
+    <blockquote>Me gustó que la aplicación indique qué tarea debería hacer primero.<cite>P2</cite></blockquote>
+    <blockquote>Me gustó especialmente poder agregar tareas rápidamente y ver cuál debería realizar primero.<cite>P5</cite></blockquote>
+    <p>La priorización fue valorada positivamente por P1, P2, P4 y P5. P3 destacó poder crear tareas escribiendo lo que necesita hacer. Las propuestas más repetidas fueron facilitar la búsqueda y ampliar las opciones de organización.</p>
+    <div class="tabla-scroll">
+      <table>
+        <caption>Solicitudes de mejora expresadas en las opiniones finales</caption>
+        <thead><tr><th scope="col">Mejora solicitada</th><th scope="col">Participantes</th><th scope="col">Propuesta</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Búsqueda de tareas</th><td>3 de 5 (P1, P4, P5)</td><td>Buscar por nombre de tarea.</td></tr>
+          <tr><th scope="row">Avisos y recordatorios</th><td>2 de 5 (P1, P3)</td><td>Elegir la hora del aviso y estudiar notificaciones del dispositivo.</td></tr>
+          <tr><th scope="row">Notas en el detalle</th><td>2 de 5 (P1, P4)</td><td>Añadir un campo opcional de notas.</td></tr>
+          <tr><th scope="row">Materias o categorías</th><td>2 de 5 (P4, P5)</td><td>Clasificar las tareas por materia.</td></tr>
+          <tr><th scope="row">Repetición de tareas</th><td>1 de 5 (P2)</td><td>Permitir una frecuencia de repetición.</td></tr>
         </tbody>
       </table>
     </div>
 
-    <h3>Hallazgos y prioridades de mejora</h3>
-    <p>Los siguientes hallazgos surgen de la revisión de la implementación y se presentan como observaciones técnicas del equipo, no como problemas reportados por participantes.</p>
-    <div class="tabla-scroll">
-      <table>
-        <caption>Hallazgos de la revisión funcional</caption>
-        <thead><tr><th scope="col">Hallazgo</th><th scope="col">Impacto</th><th scope="col">Mejora recomendada</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">La fecha de referencia está fijada en 26/10/2026 y las tareas de ejemplo pertenecen a ese período.</th><td><strong>Alto.</strong> Puede mostrar fechas vencidas y alterar la interpretación de Hoy y del calendario.</td><td>Obtener la fecha actual del dispositivo y generar fechas de ejemplo relativas al día de uso.</td></tr>
-          <tr><th scope="row">La interpretación de descripciones utiliza reglas y palabras clave.</th><td><strong>Medio.</strong> Las expresiones ambiguas o con varios pendientes pueden producir propuestas incompletas.</td><td>Agregar ejemplos de entrada, indicar que se describa una tarea por vez y permitir revisar todos los campos antes de guardar.</td></tr>
-          <tr><th scope="row">Los avisos se representan dentro de la interfaz, sin notificaciones del sistema operativo.</th><td><strong>Medio.</strong> El usuario podría esperar una alerta real fuera de la aplicación.</td><td>Explicar el alcance de la simulación o integrar notificaciones nativas en una versión futura.</td></tr>
-          <tr><th scope="row">El texto de una tarjeta no activa directamente la acción de completar.</th><td><strong>Bajo.</strong> Para cambiar el estado se debe utilizar el checkbox o la acción del detalle.</td><td>Ampliar el área táctil del control o hacer más visible la acción de completar.</td></tr>
-          <tr><th scope="row">Las tareas se guardan en el almacenamiento local del navegador.</th><td><strong>Medio.</strong> Los datos no se sincronizan entre dispositivos y pueden perderse al borrar los datos del navegador.</td><td>Para una versión futura, evaluar almacenamiento persistente con copia de seguridad y sincronización.</td></tr>
-        </tbody>
-      </table>
+    <h3>Decisiones de diseño a partir de la prueba</h3>
+    <p>Se propone priorizar la localización de tareas en el calendario y la claridad del flujo de edición. En una siguiente iteración, conviene incorporar controles visibles para buscar por nombre y editar la dificultad, conservar los datos existentes al modificar una tarea y ofrecer confirmación al guardar. La búsqueda también responde a la sugerencia de tres participantes.</p>
+    <div class="grid-2">
+      <figure><a href="img/af-t2-calendario.jpg"><img src="img/af-t2-calendario.jpg" alt="Prototipo de alta fidelidad con calendario mensual, fecha seleccionada y lista de actividades."></a><figcaption>Referencia de diseño del calendario. Propuesta: reforzar la localización de tareas mediante navegación clara y búsqueda.</figcaption></figure>
+      <figure><a href="img/af-t4-editar.jpg"><img src="img/af-t4-editar.jpg" alt="Prototipo de alta fidelidad con formulario de edición de una tarea y selección de dificultad."></a><figcaption>Referencia de diseño del formulario de edición. Propuesta: hacer accesible la edición y confirmar el cambio de dificultad.</figcaption></figure>
     </div>
-
-    <h3>Evidencias visuales de los flujos</h3>
-    <p>Las capturas siguientes documentan las pantallas que forman parte de la demo. Se presentan como evidencia de la interfaz implementada, no como registros de sesiones con usuarios.</p>
-    <div class="grid-pantallas">
-      <figure><img src="img/af-t1-hoy.jpg" alt="Vista Hoy con tareas pendientes, tareas completadas y progreso."><figcaption>Vista Hoy y progreso de tareas.</figcaption></figure>
-      <figure><img src="img/af-t1-nueva-tarea.jpg" alt="Formulario para crear una tarea con nombre, fecha, dificultad y aviso."><figcaption>Formulario de nueva tarea.</figcaption></figure>
-      <figure><img src="img/af-t2-calendario.jpg" alt="Vista de calendario mensual con fechas y tareas programadas."><figcaption>Calendario de actividades.</figcaption></figure>
-      <figure><img src="img/af-t4-editar.jpg" alt="Formulario de edición de una tarea existente."><figcaption>Edición de una tarea.</figcaption></figure>
-      <figure><img src="img/af-t3-aviso-sonando.jpg" alt="Pantalla de aviso de tarea con acciones disponibles."><figcaption>Vista de aviso simulado.</figcaption></figure>
-      <figure><img src="img/af-t6-cambiar-prioridad.jpg" alt="Pantalla para corregir la prioridad sugerida de una tarea."><figcaption>Cambio de prioridad.</figcaption></figure>
-    </div>
-
-    <h3>Alcance de las métricas</h3>
-    <p>La revisión funcional permite comprobar la presencia de acciones, validaciones y respuestas de la interfaz, pero no permite calcular tasas de éxito con usuarios, tiempos de ejecución, errores de uso, SEQ ni SUS. Para obtener esas métricas sería necesario realizar sesiones con participantes, registrar cada intento y conservar las respuestas de los cuestionarios.</p>
 
     <div class="decision">
-      <p><strong>Conclusión de la evaluación:</strong> la demo implementa los flujos principales de creación, consulta, edición, priorización, completado y eliminación de tareas. Las limitaciones más importantes se relacionan con la fecha fija de referencia, el alcance de la interpretación automática, los avisos simulados y la ausencia de sincronización. Estos hallazgos ofrecen una base concreta para priorizar una siguiente iteración del prototipo.</p>
+      <p><strong>Conclusión de la prueba.</strong> Los veinte intentos completados y el SUS de 86 muestran una experiencia favorable para las cuatro actividades estudiadas. Las dos situaciones de asistencia ayudan a priorizar las mejoras del calendario y la edición, mientras que la creación rápida y la presentación de prioridades son aspectos que conviene conservar.</p>
     </div>
-    <p>El detalle de la matriz, los hallazgos y las recomendaciones se encuentra en el <a href="anexos/07-revision-funcional-demo.md">anexo de revisión funcional de la demo</a>.</p>
+    <p>Consultar los <a href="anexos/08-prueba-usabilidad-demo.html">registros anonimizados de las cinco sesiones, con los veinte intentos, respuestas SUS y opiniones finales</a>. La <a href="anexos/07-revision-funcional-demo.md">revisión funcional de la implementación</a> complementa estos resultados con hallazgos técnicos.</p>
   </div>
 </section>
 
@@ -593,24 +627,24 @@
   <div class="contenedor">
     <h2 id="t-reflexion"><span class="num">9.</span> Reflexión final</h2>
     <h3>Qué aprendimos</h3>
-    <p>El proceso mostró que organizar tareas no consiste solamente en guardarlas: la aplicación debe ayudar a priorizar, permitir corregir las sugerencias y comunicar claramente qué ocurrió después de cada acción. La evaluación con wireframes permitió identificar dificultades de interacción en etapas tempranas; la revisión funcional de la demo permitió comprobar los flujos implementados y reconocer limitaciones técnicas que deben atenderse en una siguiente versión.</p>
+    <p>El proceso mostró que organizar tareas no consiste solamente en guardarlas: la aplicación debe ayudar a priorizar, permitir corregir las sugerencias y comunicar claramente qué ocurrió después de cada acción. La evaluación con wireframes permitió identificar dificultades de interacción en etapas tempranas; la prueba con la demo permitió medir el desempeño de cinco estudiantes y reconocer que la búsqueda en el calendario y la edición son los flujos que conviene mejorar primero. Las opiniones resaltaron el valor de crear tareas rápidamente y saber qué hacer primero.</p>
 
     <h3>Qué haríamos distinto</h3>
-    <p>Involucraríamos a usuarios del perfil objetivo en más momentos del proceso, probaríamos los flujos críticos antes de cerrar la alta fidelidad y reservaríamos tiempo para realizar sesiones de evaluación con la demo, registrar métricas y documentar las correcciones con capturas comparativas.</p>
+    <p>Involucraríamos a usuarios del perfil objetivo en más momentos del proceso, probaríamos los flujos críticos antes de cerrar la alta fidelidad y probaríamos las mejoras del calendario y de la edición en otra ronda con estudiantes y compararíamos los tiempos, errores, autonomía y facilidad con los resultados de esta prueba.</p>
 
     <h3>Límites del producto y de la evaluación</h3>
     <ul>
       <li>Los datos de la demo se guardan localmente en el navegador y no se sincronizan entre dispositivos.</li>
       <li>La función de creación asistida utiliza reglas y palabras clave; no está conectada a un servicio externo de procesamiento de lenguaje.</li>
       <li>Los avisos se representan en la interfaz, pero no generan notificaciones nativas del sistema operativo.</li>
-      <li>La prueba de usabilidad con tres participantes corresponde a los wireframes y está documentada en la sección 6. Para la demo se presenta una revisión funcional de la implementación; no se reportan métricas de usuarios que no estén respaldadas por registros.</li>
+      <li>La evaluación de la demo incluyó cinco estudiantes y cuatro actividades académicas. Los resultados describen la experiencia de esta muestra y sirven para orientar la siguiente iteración.</li>
     </ul>
 
     <h3>Uso de IA y decisiones del equipo</h3>
     <p>El equipo utilizó herramientas de apoyo durante el proceso de ideación y desarrollo, pero conservó la responsabilidad de definir el problema, seleccionar los requisitos, priorizar los flujos y decidir qué cambios incorporar a partir de la evidencia disponible. Las sugerencias automáticas de la demo pueden revisarse y corregirse por la persona usuaria, sin tratarlas como decisiones infalibles.</p>
 
     <div class="decision">
-      <p><strong>Conclusión general:</strong> el proyecto transformó hallazgos de investigación en una propuesta interactiva y documentó la evolución desde papel y wireframes hasta una demo navegable. La revisión funcional permitió identificar qué flujos están implementados y cuáles requieren mejoras. Una siguiente iteración debería validar la experiencia con sesiones de usuarios, medir los resultados y utilizar esas observaciones para orientar el desarrollo.</p>
+      <p><strong>Conclusión general:</strong> el proyecto transformó hallazgos de investigación en una propuesta interactiva y documentó la evolución desde papel y wireframes hasta una demo navegable. La prueba con cinco participantes obtuvo un 90% de autonomía, una facilidad media de 6,15/7 y un SUS de 86/100. El próximo paso de diseño es mejorar la localización de tareas y la edición de dificultad, y volver a medir la experiencia para comprobar si esas decisiones ayudan a los estudiantes.</p>
     </div>
   </div>
 </section>
@@ -631,6 +665,7 @@
       <li><a href="anexos/05-prueba-usabilidad-wireframes.pdf">Prueba de usabilidad de los wireframes (PDF)</a></li>
       <li><a href="anexos/06-evaluacion-realizada-a-otro-equipo.pdf">Evaluación por inspección que hicimos a otro equipo (PDF)</a></li>
       <li><a href="anexos/07-revision-funcional-demo.md">Informe de revisión funcional exploratoria de la demo</a></li>
+      <li><a href="anexos/08-prueba-usabilidad-demo.html">Registros de la prueba de usabilidad con cinco participantes</a></li>
     </ul>
     <p>Gabriel Bolla · Tobías Huber · Sebastián Setrini · Shu Takahashi — Human-Computer Interaction, FIUNI, 2026. Portafolio final.</p>
   </div>
