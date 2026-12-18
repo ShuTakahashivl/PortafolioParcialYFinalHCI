@@ -71,6 +71,7 @@ aside label{display:flex;gap:8px;align-items:center;margin-top:10px;font-size:12
 <p>Prototipo funcional. Elige una tarea para empezar y úsalo como una app real: escribe, marca, guarda, edita y elimina.</p>
 <div id="tl"></div>
 <label><input type="checkbox" id="fl"> La IA falla en el próximo intento</label>
+<button class="sb" id="sim">🔔 Ver diseño del aviso (Tarea 3)</button>
 <button class="sb" id="rs">↺ Reiniciar datos</button>
 </aside>
 <div id="ph"></div>
@@ -208,13 +209,13 @@ $('ph').addEventListener('input',upd);$('ph').addEventListener('change',upd);
 
 const T=[['Tarea 1','Anotar una tarea con su fecha y qué tan difícil es','Toca “Añadir tarea”, llena los datos y elige un aviso.',()=>A.tab('hoy')],
 ['Tarea 2','Saber qué tengo que hacer primero hoy','Mira la tarjeta marcada “Empieza por esta”; marca tareas como hechas.',()=>A.tab('hoy')],
-['Tarea 3','Ver diseño del aviso','Abre una vista de ejemplo del aviso y sus acciones.',()=>A.sim()],
 ['Tarea 4','Cambiar la fecha o la dificultad de una tarea','Toca “Editar” en una tarea y guarda los cambios.',()=>A.tab('hoy')],
 ['Tarea 5','Registrar una tarea con mis palabras y que la IA decida la prioridad','Escribe o usa una sugerencia y genera la propuesta.',()=>{S.hist=['hoy'];S.scr='ia';S.errs={};R()}],
 ['Tarea 6','Corregir la prioridad que sugirió la IA','Toca “Cambiar prioridad”, elige otra y aplícala.',()=>{S.prop={n:'Estudiar Álgebra para el parcial',d:add(TODAY,4),df:'Alta',ai:'Alta',av:'2d',ac:'',manual:false};S.hist=['hoy'];S.scr='prop';R()}]];
 A.sim=()=>{const t=tasks.filter(t=>!t.done&&t.av!=='none').sort((a,b)=>a.d.localeCompare(b.d))[0]||tasks[0];if(t)S.alertId=t.id;S.hist=['hoy'];S.scr='alerta';R()};
 $('tl').innerHTML=T.map((t,i)=>`<button class="t" data-i="${i}"><b>${t[0]}</b>${t[1]}<br><small>${t[2]}</small></button>`).join('');
 $('tl').onclick=e=>{const b=e.target.closest('.t');if(!b)return;document.querySelectorAll('.t').forEach(x=>x.classList.toggle('on',x===b));S.toast='';S.modal=0;S.hist=[];T[b.dataset.i][3]()};
+$('sim').onclick=()=>{S.modal=0;A.sim()};
 $('fl').onchange=e=>{S.fail=e.target.checked};
 $('rs').onclick=()=>{tasks=seed();sv();S.ia={text:'',auto:true};S.modal=0;S.toast='';S.hist=[];S.scr='hoy';R()};
 R();
