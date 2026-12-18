@@ -43,6 +43,9 @@ body{background:var(--bg);color:var(--tx);font:14px/1.4 Inter,system-ui,-apple-s
 .spin{width:44px;height:44px;border:4px solid #dbe5f7;border-top-color:#2457a6;border-radius:50%;animation:sp 1s linear infinite;margin:120px auto 16px}@keyframes sp{to{transform:rotate(360deg)}}
 @media(max-width:600px){body{padding:8px;gap:10px}#ph{width:100%;max-width:420px}.demo-controls{max-width:420px}.demo-controls .sb,.demo-controls label{font-size:13px;padding:8px 10px}}
 #ph :focus-visible{outline:3px solid #2457a6;outline-offset:2px}
+.task-order{display:flex;align-items:center;gap:10px;margin:12px 0 10px}
+.task-order label{font-weight:600;white-space:nowrap}
+.task-order select{min-width:0;flex:1;min-height:42px;padding:8px 10px;border:1px solid #b9c3d6;border-radius:8px;background:#fff;color:#1b2433;font:inherit}
 .calendar-search{margin:4px 0 14px}
 .calendar-search .lb{margin:0 0 6px}
 .calendar-search .in{min-height:44px}
@@ -79,13 +82,18 @@ const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;',
 const AV=[['none','Sin aviso'],['1d','1 día antes','a las 9:00'],['2d','2 días antes','a las 9:00'],['c','A elección']];
 const avl=t=>t.av==='c'?(t.ac?'El '+fmt(t.ac)+' a las 9:00':'A elección'):(AV.find(a=>a[0]===t.av)||AV[0])[1]+(t.av==='none'||!t.av?'':' (9:00)');
 const ORD={Alta:0,Media:1,Baja:2},byP=(a,b)=>ORD[a.df]-ORD[b.df]||a.d.localeCompare(b.d);
+const byDate=(a,b)=>a.d.localeCompare(b.d)||byP(a,b);
+const byName=(a,b)=>a.n.localeCompare(b.n,'es',{sensitivity:'base'})||byDate(a,b);
+const ORDER={priority:byP,date:byDate,name:byName};
+const ordered=(list,order)=>[...list].sort(ORDER[order]||byP);
+const orderControl=(value)=>`<div class="task-order"><label for="task-order">Ordenar por</label><select id="task-order"><option value="priority"${value==='priority'?' selected':''}>Prioridad (alta primero)</option><option value="date"${value==='date'?' selected':''}>Fecha de entrega</option><option value="name"${value==='name'?' selected':''}>Nombre (A–Z)</option></select></div>`;
 const P={back:'M15 18l-6-6 6-6',trash:'M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14',eye:'M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12zM12 9a3 3 0 100 6 3 3 0 000-6',edit:'M12 20h9M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4z',bell:'M6 8a6 6 0 0112 0c0 7 3 9 3 9H3s3-2 3-9M10 21h4',cal:'M3 5h18v16H3zM3 10h18M8 3v4M16 3v4',check:'M20 6L9 17l-5-5',plus:'M12 5v14M5 12h14',user:'M20 21a8 8 0 10-16 0M12 11a4 4 0 100-8 4 4 0 000 8',spark:'M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z',search:'M11 4a7 7 0 100 14 7 7 0 000-14zM21 21l-5-5',home:'M9 12l2 2 4-4M12 3a9 9 0 100 18 9 9 0 000-18'};
 const ic=(n,s=16)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${P[n]}"/></svg>`;
 const seed=()=>[{id:1,n:'Preparar presentación',d:add(TODAY,1),df:'Media',av:'1d',done:0,est:'45 min'},{id:2,n:'Estudiar para parcial',d:add(TODAY,2),df:'Alta',av:'1d',done:0,est:''},{id:3,n:'Entregar informe de usabilidad',d:add(TODAY,4),df:'Alta',av:'1d',done:0,est:''},{id:4,n:'Enviar informe',d:TODAY,df:'Baja',av:'none',done:1,est:''},{id:5,n:'Entregar TP',d:add(TODAY,2),df:'Baja',av:'none',done:1,est:''}];
 let tasks=null;try{tasks=JSON.parse(localStorage.getItem('tt1'))}catch(e){}if(!tasks)tasks=seed();
 const sv=()=>{try{localStorage.setItem('tt1',JSON.stringify(tasks))}catch(e){}},nid=()=>Math.max(0,...tasks.map(t=>t.id))+1,gt=id=>tasks.find(x=>x.id==id);
 const SUG=[['Parcial este viernes','Tengo parcial de Álgebra este viernes'],['TP grupal','Tengo que entregar un TP grupal el lunes']];
-let S={scr:'hoy',hist:[],draft:{},editing:0,sel:0,toast:'',modal:0,cal:{y:now.getFullYear(),m:now.getMonth(),sel:TODAY,query:''},ia:{text:'',auto:true},prop:null,fail:false,ctx:'task',errs:{},pv:'',alertId:3},tm,ls='';
+let S={scr:'hoy',hist:[],draft:{},editing:0,sel:0,toast:'',modal:0,order:'priority',cal:{y:now.getFullYear(),m:now.getMonth(),sel:TODAY,query:'',order:'date'},ia:{text:'',auto:true},prop:null,fail:false,ctx:'task',errs:{},pv:'',alertId:3},tm,ls='';
 
 function mk(x,auto){const l=x.toLowerCase();let df=/parcial|examen|final|proyecto|entrega/.test(l)?'Alta':/tp|trabajo|present|informe|expos/.test(l)?'Media':'Baja',d;
  const W={domingo:0,lunes:1,martes:2,miércoles:3,miercoles:3,jueves:4,viernes:5,sábado:6,sabado:6};
@@ -100,7 +108,7 @@ const normalized=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').to
 const calCard=(t,search=false)=>`<div class="card"><b>${esc(t.n)}</b><div class="cal-task-date">${lng(t.d)} · ${fmt(t.d)}</div><div><span class="tag" style="background:#e6efff;color:#2457a6;border-color:#bcd0f5">${t.done?'Completada':'Pendiente'}</span> <span class="tag ${t.df}">Dificultad ${t.df}</span></div><div class="cal-task-actions">${search?`<button class="btn o s" data-a="calvisit:${t.id}">Ver en calendario</button>`:`<button class="btn o s" data-a="det:${t.id}">Ver detalle</button>`}<button class="btn o s" data-a="edit:${t.id}">Editar tarea</button></div></div>`;
 const calMatches=q=>{
   const text=normalized(q);
-  const found=tasks.filter(t=>normalized(t.n).includes(text)).sort((a,b)=>a.d.localeCompare(b.d));
+  const found=ordered(tasks.filter(t=>normalized(t.n).includes(text)),S.cal.order);
   return `<h3>Resultados de búsqueda <span class="mut">${found.length} ${found.length===1?'tarea':'tareas'}</span></h3>${found.length?found.map(t=>calCard(t,true)).join(''):'<p class="mut">No encontramos tareas con ese nombre. Prueba otra palabra.</p>'}`;
 };
 function updateCalSearch(value){
@@ -114,8 +122,9 @@ function updateCalSearch(value){
 const modal=()=>{const t=gt(S.modal);return t?`<div class="ov"><div class="card"><b style="font-size:16px">¿Eliminar esta tarea?</b><p class="mut">Esta acción quitará la tarea de tu lista de forma permanente.</p><div class="card" style="background:#eef4ff;margin-top:10px"><b>${esc(t.n)}</b><div class="mut">Fecha límite: ${fmt(t.d)}</div></div><button class="btn" data-a="mc">Cancelar</button><button class="btn l" style="color:#d92d20" data-a="mdel">${ic('trash',14)} Eliminar</button></div></div>`:''};
 
 const SC={
-hoy(){const p=tasks.filter(t=>!t.done).sort(byP),c=tasks.filter(t=>t.done),n=tasks.length,pc=n?Math.round(c.length/n*100):0;
-return['Hoy',`<h2>Hoy · ${lng(TODAY)}</h2><div class="row mut"><span class="sp">Progreso del día: ${c.length} de ${n} completadas</span><b>${pc}%</b></div><div class="bar"><i style="width:${pc}%"></i></div><h3>Pendientes <span class="mut">${p.length} tareas</span></h3>${p.map((t,i)=>tk(t,i===0)).join('')||'<p class="mut">No tienes tareas pendientes 🎉</p>'}<h3>Completadas</h3>${c.map(t=>tk(t)).join('')||'<p class="mut">Aún no completaste ninguna.</p>'}<div class="fab"><button class="btn" data-a="add">${ic('plus')} Añadir tarea</button></div>`,{nav:'hoy',home:1}]},
+hoy(){const pending=tasks.filter(t=>!t.done),p=ordered(pending,S.order),c=ordered(tasks.filter(t=>t.done),S.order),n=tasks.length,pc=n?Math.round(c.length/n*100):0;
+ const suggested=ordered(pending,'priority')[0]?.id;
+return['Hoy',`<h2>Hoy · ${lng(TODAY)}</h2><div class="row mut"><span class="sp">Progreso del día: ${c.length} de ${n} completadas</span><b>${pc}%</b></div><div class="bar"><i style="width:${pc}%"></i></div>${orderControl(S.order)}<h3>Pendientes <span class="mut">${p.length} tareas</span></h3>${p.map(t=>tk(t,t.id===suggested)).join('')||'<p class="mut">No tienes tareas pendientes 🎉</p>'}<h3>Completadas</h3>${c.map(t=>tk(t)).join('')||'<p class="mut">Aún no completaste ninguna.</p>'}<div class="fab"><button class="btn" data-a="add">${ic('plus')} Añadir tarea</button></div>`,{nav:'hoy',home:1}]},
  cal(){
   const {y,m,sel,query}=S.cal,off=(new Date(y,m,1).getDay()+6)%7,nd=new Date(y,m+1,0).getDate();
   let cells='';
@@ -125,10 +134,11 @@ return['Hoy',`<h2>Hoy · ${lng(TODAY)}</h2><div class="row mut"><span class="sp"
     const classes=[k===TODAY?'td':'',k===sel?'sl':'',c?'has-tasks':''].join(' ');
     cells+=`<button class="${classes}" data-a="day:${k}" aria-label="${lng(k)} de ${y}, ${c} ${c===1?'tarea':'tareas'}" aria-pressed="${k===sel}" ${k===TODAY?'aria-current="date"':''}>${d}<small>${c?'•'+c:''}</small></button>`;
   }
-  const L=tasks.filter(t=>t.d===sel);
+  const L=ordered(tasks.filter(t=>t.d===sel),S.cal.order);
   const searching=Boolean(normalized(query));
   return ['Calendario',`<h2>Calendario</h2>
     <div class="calendar-search"><label class="lb" for="cal-search">Buscar tareas por nombre</label><input type="search" id="cal-search" class="in" value="${esc(query)}" placeholder="Ej.: exposición" autocomplete="off" aria-controls="cal-search-results"></div>
+    ${orderControl(S.cal.order)}
     <div id="cal-search-results" class="cal-search-results" aria-live="polite" ${searching?'':'hidden'}>${searching?calMatches(query):''}</div>
     <div class="cal-day-panel" id="cal-day-panel" ${searching?'hidden':''}>
       <div class="row cp cal-tools"><button class="btn l" data-a="cm:-1" aria-label="Mes anterior">‹</button><b class="sp cen">${MN[m]} ${y}</b><button class="btn l" data-a="cm:1" aria-label="Mes siguiente">›</button><button class="btn o s today" data-a="calnow">Hoy</button></div>
@@ -197,7 +207,7 @@ pedit(){S.draft={n:S.prop.n,d:S.prop.d,df:S.prop.df,av:S.prop.av,ac:''};S.editin
 pdis(){S.hist=[];S.scr='hoy';R()}
 };
 $('ph').addEventListener('click',e=>{const el=e.target.closest('[data-a]');if(!el)return;const[a,...r]=el.dataset.a.split(':');if(A[a])A[a](r.join(':'))});
-const upd=e=>{const el=e.target;if(el.id==='cal-search'){updateCalSearch(el.value);return}const k=el.dataset.k;if(!k)return;const v=el.type==='checkbox'?el.checked:el.value;if(k.indexOf('ia.')===0)S.ia[k.slice(3)]=v;else S.draft[k]=v;if(el.type==='checkbox'||el.type==='date')R()};
+const upd=e=>{const el=e.target;if(el.id==='task-order'){if(e.type==='change'){if(S.scr==='cal')S.cal.order=el.value;else S.order=el.value;R();$('task-order')?.focus()}return}if(el.id==='cal-search'){updateCalSearch(el.value);return}const k=el.dataset.k;if(!k)return;const v=el.type==='checkbox'?el.checked:el.value;if(k.indexOf('ia.')===0)S.ia[k.slice(3)]=v;else S.draft[k]=v;if(el.type==='checkbox'||el.type==='date')R()};
 $('ph').addEventListener('input',upd);$('ph').addEventListener('change',upd);
 
 A.sim=()=>{const t=tasks.filter(t=>!t.done&&t.av!=='none').sort((a,b)=>a.d.localeCompare(b.d))[0]||tasks[0];if(t)S.alertId=t.id;S.hist=['hoy'];S.scr='alerta';R()};

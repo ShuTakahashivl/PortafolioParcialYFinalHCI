@@ -39,7 +39,7 @@ Portafolio final del proyecto de **Human-Computer Interaction** (FIUNI, 2026): p
 - `img/`: capturas, fotos y diagramas.
 - `anexos/`: documentos de trabajo y evidencias de las etapas del proceso, incluidos los registros de la prueba de usabilidad con la demo y el informe de revisión funcional.
 
-La demo funcional mejorada se publica en la carpeta `demo/` de este repositorio. Incorpora búsqueda por nombre, navegación a la fecha de la tarea y edición de dificultad con una confirmación explícita. El prototipo original del equipo y el video de demostración sirven como referencia de la versión evaluada.
+La demo funcional mejorada se publica en la carpeta `demo/` de este repositorio. Incorpora búsqueda por nombre, orden por prioridad, fecha o nombre, navegación a la fecha de la tarea y edición de dificultad con una confirmación explícita. El prototipo original del equipo y el video de demostración sirven como referencia de la versión evaluada.
 
 ## Alcance de la demo
 
